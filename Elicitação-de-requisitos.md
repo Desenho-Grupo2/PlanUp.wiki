@@ -57,4 +57,5 @@ Serão feito protótipos de baixa-fidelidade, em papel para validar hipóteses d
 ## 3. Referência bibliográfica
 
 [1] SAFe 4.0, disponível em "http://v4.scaledagileframework.com/".
+
 [2] Donald G. Firesmith: “Quality Requirements Checklist”, in Journal of Object Technology, vol. 4, no. 9 November-December 2005, pp. 31-38
