@@ -45,11 +45,14 @@ Requisitos não funcionais | Listar requisitos não funcionais.
 ## 2. Elicitação de requisitos
 
 ### 2.1 Questionário
+O questionário será aplicado a um conjunto significativo dos usuários. Usuários não-alvo da aplicação não devem participar do questionário, ou suas respostas devem ser filtradas. O questionário terá objetivo principal de entender demandas não atendidas pelos competidores atuais do sistema e entender o ambiente e a frequência que o público alvo se dispõe em relação a utilizar o sistema proposto.
+Os formulários serão aplicados, registrados, e analizados pela ferramenta [Google Forms](https://docs.google.com/forms/u/0/)
 
 ### 2.2 Entrevistas
+Serão feitas entrevistas semi-abertas. Os entrevistadores irão pré-definir um conjunto de perguntas aos entrevistados. As perguntas formuladas serão feitas e as respostas relevantes para a pergunta serão registradas. É natural e bem vindo que novas perguntas surjam durante a entrevista. Estas perguntas e respostas serão também registradas e farão parte da análise de respostas juntamente com as perguntas pré-definidas.
 
 ### 2.3 Protótipos
-
+Serão feito protótipos de baixa-fidelidade, em papel para validar hipóteses de como deve ser a interface gráfica da aplicação, bem como os fluxos principais dos usuários.
  
 # Referência bibliográfica
 
