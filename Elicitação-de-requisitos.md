@@ -1,10 +1,25 @@
 ## 1. Gerenciamento de Requisitos
-O gerenciamento de requisitos focará em garantir a qualidade dos requisitos (funcionais e não funcionais). A rastreabilidade vertical dos requisitos será feita em um modelo baseado no framework SAFe, por meio de epicos, features, histórias de usuário e requisitos não funcionais [1]. Utizando este modelo de gerência de requisitos será possível fazer a rastreabilidade dos requisitos, mantê-los atômicos (em nível de história de usuários) e independentes. Features e histórias de usuários serão representadas como issues no Github, onde cada issue possui um conjunto de pessoas assinalados como responsáveis pela issue. Este grupo também irá garantir que a história está correta, priorizada, não ambígua e alocada num tempo razoável de realização.
-
+O gerenciamento de requisitos focará em garantir a qualidade dos requisitos (funcionais e não funcionais). A rastreabilidade vertical dos requisitos será feita em um modelo baseado no framework SAFe, por meio de epicos, features, histórias de usuário e requisitos não funcionais [1]. Utizando este modelo de gerência de requisitos será possível fazer a rastreabilidade dos requisitos, mantê-los atômicos (em nível de história de usuários) e independentes. Features e histórias de usuários serão representadas como issues no Github, onde cada issue possui um conjunto de pessoas assinalados como responsáveis pela issue. Este grupo também irá garantir que a história está correta, priorizada, não ambígua e alocada num tempo razoável de realização, ou seja, que a história esteja de acordo com um checklist [2] simples de qualidade de requisitos.
 
 ### 1.1 Rastreabilidade dos requisitos
 
-### 1.2 Modeo de épicos, features e histórias
+A rastreabilidade dos requisitos se dará da seguinte forma:
+1. Cada história de usuário é oriunda de uma única feature;
+2. Cada feature é oriunda um único épico;
+3. Cada épico é orundo de um único terma de investimento (no nosso caso, há apenas um tema de investimento).
+
+Isso garante que o "caminho" de um requisito é único.
+
+### 1.2 Modelo de épicos, features e histórias
+
+Épico        | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
+Content in the first column | Content in the second column
+Content in the first column | Content in the second column
+
+
 
 ## 2. Elicitação de requisitos
 
