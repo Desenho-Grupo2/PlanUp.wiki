@@ -22,6 +22,25 @@ Valor | qual o valor agregado?
 Critérios de aceitação | como determinar se este épico foi implementado?
 Requisitos não funcionais | Listar requisitos não funcionais.
 
+#### 1.2.2 Features
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Critérios de aceitação | como determinar se esta feature foi implementada?
+Requisitos não funcionais | Listar requisitos não funcionais.
+
+#### 1.2.3 Histórias de usuário
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome significativo
+Eu, como | Papel do usuário
+Gostaria de | atividade em questão
+Para que | valor agregado
+Critérios de aceitação | como determinar se esta feature foi implementada?
+Requisitos não funcionais | Listar requisitos não funcionais.
 
 ## 2. Elicitação de requisitos
 
