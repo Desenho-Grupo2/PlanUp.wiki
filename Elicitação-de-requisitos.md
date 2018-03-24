@@ -14,4 +14,7 @@ O gerenciamento de requisitos focará em garantir a qualidade dos requisitos (fu
 
 ### 2.3 Protótipos
 
- Donald G. Firesmith: “Quality Requirements Checklist”, in Journal of Object Technology, vol. 4, no. 9 November-December 2005, pp. 31-38
+ 
+# Referência bibliográfica
+
+Donald G. Firesmith: “Quality Requirements Checklist”, in Journal of Object Technology, vol. 4, no. 9 November-December 2005, pp. 31-38
