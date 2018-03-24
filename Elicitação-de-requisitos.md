@@ -12,13 +12,15 @@ Isso garante que o "caminho" de um requisito é único.
 
 ### 1.2 Modelo de épicos, features e histórias
 
-Épico        | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
-Content in the first column | Content in the second column
-Content in the first column | Content in the second column
+#### 1.2.1 Épicos
 
+Campo       | Descrição
+------------ | -------------
+Cliente | a quem agrega valor?
+Descrição | sobre o quê é este épico?
+Valor | qual o valor agregado?
+Critérios de aceitação | como determinar se este épico foi implementado?
+Requisitos não funcionais | Listar requisitos não funcionais.
 
 
 ## 2. Elicitação de requisitos
