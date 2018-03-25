@@ -1,1 +1,1 @@
-Welcome to the appjava wiki!
+Welcome!
