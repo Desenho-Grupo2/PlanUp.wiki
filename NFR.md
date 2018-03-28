@@ -8,6 +8,6 @@ Dos quais decompomos até identificarmos operacionalizações que nos viabilizas
 
 ### Versão 1
 
-![NFR-PlanUp](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjang/imgs/NFR-PlanUp.png)
+![NFR](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjang/imgs/NFR-PlanUp.png)
 
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjang/imgs/NFR-PlanUp.png)
