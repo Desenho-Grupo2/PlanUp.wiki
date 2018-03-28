@@ -26,7 +26,7 @@ Requisitos não funcionais | Listar requisitos não funcionais.
 Campo       | Descrição
 ------------ | -------------
 Usuários | Graduandos na UnB.
-Descrição | Funcionalidades torno de Aluno: criar um usuário de aluno, visualizar seu usuário, editar suas informações, deletar seu usuário.
+Descrição | Funcionalidades torno de disciplinas de graduandos: criar disciplinas, associar campus, turmas, data, horários, professor a cada discplina.
 Critérios de aceitação | Ser possível:
 Requisitos não funcionais | Listar requisitos não funcionais.
 
