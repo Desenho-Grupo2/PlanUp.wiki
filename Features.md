@@ -26,7 +26,11 @@
 
 > [**E03FE03 - Gerar relatório de disciplina**](#E03FE03)
 
-> [**E04FE01 - X**](#E04FE01)
+> [**E04FE01 - Criar tarefa**](#E04FE01)
+
+> [**E04FE02 - Visualizar tarefa**](#E04FE02)
+
+> [**E04FE03 - Excluir tarefa**](#E04FE03)
 
 >
 
