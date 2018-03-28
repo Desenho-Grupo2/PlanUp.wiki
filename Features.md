@@ -4,33 +4,33 @@
 
 ***
 
-> [**E01FE01 - Cadastrar perfil de aluno**](#E01FE01)
+> [**E01F01 - Cadastrar perfil de aluno**](#E01F01)
 
-> [**E01FE02 - Visualizar perfil de aluno**](#E01FE02)
+> [**E01F02 - Visualizar perfil de aluno**](#E01F02)
 
-> [**E01FE03 - Editar perfil de aluno**](#E01FE03)
+> [**E01F03 - Editar perfil de aluno**](#E01F03)
 
-> [**E01FE04 - Deletar perfil de aluno**](#E01FE04)
+> [**E01F04 - Deletar perfil de aluno**](#E01F04)
 
-> [**E02FE01 - Adicionar disciplina**](#E02FE01)
+> [**E02F01 - Adicionar disciplina**](#E02F01)
 
-> [**E02FE02 - Visualizar informações de disciplina**](#E02FE02)
+> [**E02F02 - Visualizar informações de disciplina**](#E02F02)
 
-> [**E02FE03 - Editar informações de disciplina**](#E02FE03)
+> [**E02F03 - Editar informações de disciplina**](#E02F03)
 
-> [**E02FE04 - Remover disciplina**](#E02FE04)
+> [**E02F04 - Remover disciplina**](#E02F04)
 
-> [**E03FE01 - Controlar assíduidade em disciplina**](#E03FE01)
+> [**E03F01 - Controlar assíduidade em disciplina**](#E03F01)
 
-> [**E03FE02 - Calcular rendimento em disciplina**](#E03FE02)
+> [**E03F02 - Calcular rendimento em disciplina**](#E03F02)
 
-> [**E03FE03 - Gerar relatório de disciplina**](#E03FE03)
+> [**E03F03 - Gerar relatório de disciplina**](#E03F03)
 
-> [**E04FE01 - Criar tarefa**](#E04FE01)
+> [**E04F01 - Criar tarefa**](#E04F01)
 
-> [**E04FE02 - Visualizar tarefa**](#E04FE02)
+> [**E04F02 - Visualizar tarefa**](#E04F02)
 
-> [**E04FE03 - Excluir tarefa**](#E04FE03)
+> [**E04F03 - Excluir tarefa**](#E04F03)
 
 >
 
