@@ -12,7 +12,7 @@
 
 Campo       | Descrição
 ------------ | -------------
-Cliente | Graduandos na UnB.
+Usuários | Graduandos na UnB.
 Descrição | Funcionalidades torno de Aluno: criar um usuário de aluno, visualizar seu usuário, editar suas informações, deletar seu usuário.
 Critérios de aceitação | Ser possível:
 Requisitos não funcionais | Listar requisitos não funcionais.
