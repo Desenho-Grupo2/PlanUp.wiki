@@ -12,7 +12,13 @@
 
 > [**E01FE04 - Deletar perfil de aluno**](#E01FE04)
 
-> [**E02FE01 - X**](#E02FE01)
+> [**E02FE01 - Adicionar disciplina**](#E02FE01)
+
+> [**E02FE02 - Visualizar informações de disciplina**](#E02FE02)
+
+> [**E02FE03 - Editar informações de disciplina**](#E02FE03)
+
+> [**E02FE04 - Remover disciplina**](#E02FE04)
 
 > [**E03FE01 - X**](#E03FE01)
 
