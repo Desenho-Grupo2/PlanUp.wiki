@@ -21,25 +21,7 @@ Descrição | Funcionalidades torno de Aluno: criar um usuário de aluno, visual
 Critérios de aceitação | Ser possível:
 Requisitos não funcionais | Listar requisitos não funcionais.
 
-### E01 - Manter Aluno
-
-Campo       | Descrição
------------- | -------------
-Usuários | Graduandos na UnB.
-Descrição | Funcionalidades torno de Aluno: criar um usuário de aluno, visualizar seu usuário, editar suas informações, deletar seu usuário.
-Critérios de aceitação | Ser possível:
-Requisitos não funcionais | Listar requisitos não funcionais.
-
-<h3 name="E01"> E01 - Manter Aluno</a>
-
-Campo       | Descrição
------------- | -------------
-Usuários | Graduandos na UnB.
-Descrição | Funcionalidades torno de Aluno: criar um usuário de aluno, visualizar seu usuário, editar suas informações, deletar seu usuário.
-Critérios de aceitação | Ser possível:
-Requisitos não funcionais | Listar requisitos não funcionais.
-
-### E02 - Manter disciplinas
+<h3 name="E02"> E02 - Manter disciplinas</a>
 
 Campo       | Descrição
 ------------ | -------------
