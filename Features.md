@@ -43,7 +43,8 @@ Campo       | Descrição
 Nome | Nome
 Descrição | Explicação curta do contexto e benefício da feature
 Valor agregado | Qual valor essa feature proporciona?
-<h3 name="E01F01"> Cadastrar perfil de aluno</a>
+
+<h3 name="E01F02"> Visualizar perfil de aluno</a>
 
 Campo       | Descrição
 ------------ | -------------
