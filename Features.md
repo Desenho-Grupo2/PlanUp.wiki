@@ -20,7 +20,11 @@
 
 > [**E02FE04 - Remover disciplina**](#E02FE04)
 
-> [**E03FE01 - X**](#E03FE01)
+> [**E03FE01 - Controlar assíduidade em disciplina**](#E03FE01)
+
+> [**E03FE02 - Calcular rendimento em disciplina**](#E03FE02)
+
+> [**E03FE03 - Gerar relatório de disciplina**](#E03FE03)
 
 > [**E04FE01 - X**](#E04FE01)
 
