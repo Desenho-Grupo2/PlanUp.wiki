@@ -5,3 +5,7 @@ Para a identificação e modelagem dos requisitos não funcionais do sistema Pla
 * Interoperabilidade;
 
 Dos quais decompomos até identificarmos operacionalizações que nos viabilizassem alcançar nossos objetivos. Abaixo está ilustrado o modelo obtido.
+
+### Versão 1
+![NFR-PlanUp](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjang/img/NFR-PlanUp.jpg)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjang/img/NFR-PlanUp.jpg)
