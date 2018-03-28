@@ -4,7 +4,13 @@
 
 ***
 
-> [**E01FE01 - X**](#E01FE01)
+> [**E01FE01 - Cadastrar perfil de aluno**](#E01FE01)
+
+> [**E01FE02 - Visualizar perfil de aluno**](#E01FE02)
+
+> [**E01FE03 - Editar perfil de aluno**](#E01FE03)
+
+> [**E01FE04 - Deletar perfil de aluno**](#E01FE04)
 
 > [**E02FE01 - X**](#E02FE01)
 
