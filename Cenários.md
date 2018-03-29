@@ -1,6 +1,6 @@
-<b>************</b> <br>
+<b>***************</b> <br>
 	<b>Cenário 001</b> <br>
-<b>************</b> <br>
+<b>***************</b> <br>
 
 <p align="justify"><b>Título:</b>Manter Aluno </p>  
 <p align="justify"><b>Objetivo:</b>Criar as condições necessárias para que o aluno consiga se cadastrar, alterar seu registro e excluir seu registro do sistema.</p> 
@@ -16,9 +16,10 @@
 									</ul></p>
 <p align="justify"><b>Pré-Condições:</b>Para que o aluno consiga alterar ou excluir sua conta do sistema, o mesmo deverá estar logado.</p>
 
-<b>************</b> 
+<br>
+<b>***************</b><br> 
 	<b>Cenário 002</b> <br>
-<b>************</b> <br>
+<b>***************</b> <br>
 
 <p align="justify"><b>Título:</b> </p> 
 <p align="justify"><b>Objetivo:</b> </p> 
