@@ -19,4 +19,7 @@
  * [NFR](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR) :cloud: 
 
 ### Planejamento de Sprints
- * [Modelagem do Processo](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelagem-do-Processo)
+ * [[Planejamento da Release]]
+  - [[Backlog do Produto]]
+  - [[Roadmap]]
+* **Sprint 0**
