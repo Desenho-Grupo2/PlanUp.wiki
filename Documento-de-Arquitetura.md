@@ -54,7 +54,7 @@ A camada de modelo é o lugar onde os dados são estruturados, consultados e val
 
 ![Diagrama de Pacotes](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/casosDeUso.jpg) 
 
-<p align="middle">Figura 2: Diagrama de Pacotes PlanUp</p>
+<p align="middle">Figura 3: Diagrama de Casos de Uso PlanUp</p>
 
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/casosDeUso.jpg)
 
