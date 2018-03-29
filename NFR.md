@@ -11,7 +11,9 @@ Dos quais decompomos até identificarmos operacionalizações que nos viabilizas
 ### Versão 1
 
 ![NFR-v1](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/NFR-v1.jpg) 
+
 Figura 1: NFR do projeto PlanUp
+
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/NFR-v1.jpg)
 
 
@@ -28,6 +30,9 @@ Figura 1: NFR do projeto PlanUp
 Algumas notações da ferramenta:
 
 ![](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/StarUML-Notacoes.png)
+
+Figura 2: algumas notações da ferramenta StarUML
+
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/StarUML-Notacoes.png)
 
 
