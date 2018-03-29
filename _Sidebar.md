@@ -12,7 +12,7 @@
 
 ### Modelagem de Requisitos
  * [Modelagem do Processo](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelagem-do-Processo)
- * [Cenários](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cenario)
+ * [Cenários](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cen%C3%A1rios)
  * [Léxicos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico)
  * [Épicos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos)
  * [Features](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features)
