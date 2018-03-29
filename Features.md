@@ -51,3 +51,108 @@ Campo       | Descrição
 Nome | Nome
 Descrição | Explicação curta do contexto e benefício da feature
 Valor agregado | Qual valor essa feature proporciona?
+
+<h3 name="E01F03"> Editar perfil de aluno</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+
+<h3 name="E01F04"> Deletar perfil de aluno</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+
+
+<h3 name="E02F01"> Adicionar disciplina</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+
+
+<h3 name="E02F02"> Visualizar informações de disciplina</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+
+
+<h3 name="E02F03"> Editar informações de disciplina</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+<h3 name="E02F04"> Remover disciplina</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+<h3 name="E03F01"> Controlar assíduidade em disciplina</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+<h3 name="E03F02"> Calcular rendimento em disciplina</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+<h3 name="E03F03"> Gerar relatório de disciplina</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+<h3 name="E04F01"> Criar tarefa</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+
+<h3 name="E04F02"> Visualizar tarefa</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
+
+
+<h3 name="E04F03"> Excluir tarefa</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Nome
+Descrição | Explicação curta do contexto e benefício da feature
+Valor agregado | Qual valor essa feature proporciona?
