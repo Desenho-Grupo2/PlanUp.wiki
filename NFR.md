@@ -10,8 +10,8 @@ Dos quais decompomos até identificarmos operacionalizações que nos viabilizas
 
 ### Versão 1
 
-![NFR-v1](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/NFR-DesenhoSoftware-2018-01-PlanUp.jpg) 
-[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/NFR-DesenhoSoftware-2018-01-PlanUp.jpg)
+![NFR-v1](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/NFR-v1.jpg) 
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/NFR-v1.jpg)
 
 
 
@@ -24,14 +24,9 @@ Dos quais decompomos até identificarmos operacionalizações que nos viabilizas
 ![](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/StarUML.png)
 
 
-Algumas notações são adaptadas pela ferramenta, como:
+Algumas notações da ferramenta:
 
-OR:
-
-![](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/OR-NFR.png)
+![](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/StarUML-Notacoes.png)
 
 
-AND:
-
-![](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/AND-NFR.png)
 
