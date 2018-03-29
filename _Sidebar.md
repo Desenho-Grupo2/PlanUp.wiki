@@ -7,10 +7,14 @@
 ## Engenharia de Requisitos :dart: 
 
 * [Elicitação de Requisitos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Elicita%C3%A7%C3%A3o-de-requisitos)
+* [Documento de Visão](#)
+* [Documento de Arquitetura](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Documento-de-Arquitetura)
 
 ### Modelagem de Requisitos
+ * [Modelagem do Processo](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelagem-do-Processo)
  * [Cenários](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cenario)
  * [Léxicos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico)
  * [Épicos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos)
  * [Features](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features)
  * [NFR](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR) :cloud: 
+ 
