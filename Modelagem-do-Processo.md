@@ -24,7 +24,7 @@
 
 ### 2.2.1 Temas de Investimento
 
-<p align="justify"> Encontrando os pontos fortes e fracos dos possíveis concorrentes, acha-se assim a chance de melhorar uma funcionalidade bem como adicionar novas funcionalidades ao software. Aqui é debatido com a equipe se os temas de investimento são válidos, <b>caso estes sejam válidos, o processo segue para a próxima atividade. </b> <b><font color="red">Caso a equipe não concorde com os temas de investimento, a atividade voltará para Identificar o contexto do problema. </font></b></p>
+<p align="justify"> Encontrando os pontos fortes e fracos dos possíveis concorrentes, acha-se assim a chance de melhorar uma funcionalidade bem como adicionar novas funcionalidades ao software. Aqui é debatido com a equipe se os temas de investimento são válidos, <b>caso estes sejam válidos, o processo segue para a próxima atividade. Caso a equipe não concorde com os temas de investimento, a atividade voltará para Identificar o contexto do problema. </b></p>
 
 <p align="justify">  </p>
 <p align="justify">  </p>
