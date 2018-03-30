@@ -169,3 +169,33 @@
 										<li>O aluno deseja visualizar sua(s) tarefa(s)</li>
 									</ul> </p>
 <p align="justify"><b>Pré-Condições:</b> O aluno estar logado</p>
+
+<b>***************</b><br> 
+	<b>Cenário 012</b> <br>
+<b>***************</b> <br>
+
+<p align="justify"><b>Título:</b> Notificar Tarefas</p> 
+<p align="justify"><b>Objetivo:</b> O aluno ser notificado sobre as tarefas cadastradas.</p> 
+<p align="justify"><b>Contexto:</b> O aluno ser notificado sobre as tarefas que ele cadastrou e que o prazo de expiração está próximo.</p> 
+<p align="justify"><b>Atores:</b> Aluno,Sistema</p> 
+<p align="justify"><b>Episódios:</b> <ul>
+										<li>O aluno já criou uma tarefa</li>
+										<li>O aluno deseja visualizar receber notificações sobre suas tarefas</li>
+										<li>O sistema manda notificações sobre as atividades cadastradas que estão prestes a serem expiradas</li>
+									</ul> </p>
+<p align="justify"><b>Pré-Condições:</b> O aluno estar logado e ter cadastrado uma tarefa</p>
+
+<b>***************</b><br> 
+	<b>Cenário 013</b> <br>
+<b>***************</b> <br>
+
+<p align="justify"><b>Título:</b> Notificar Presença</p> 
+<p align="justify"><b>Objetivo:</b> Visualizar as presenças e faltas em uma disciplina.</p> 
+<p align="justify"><b>Contexto:</b> O aluno com o intuito de verificar sua situação de presença/faltas em uma disciplina, deseja receber notificações sobre sobre a quantidade de faltas que ele pode ter em uma disciplina.</p> 
+<p align="justify"><b>Atores:</b> Aluno,Sistema</p> 
+<p align="justify"><b>Episódios:</b> <ul>
+										<li>O aluno já adicionou uma presença/falta na disciplina</li>
+										<li>O aluno deseja receber notificações sobre suas presenças/faltas</li>
+										<li>O sistema manda notificações sobre as presenças/faltas em uma disciplina</li>
+									</ul> </p>
+<p align="justify"><b>Pré-Condições:</b> O aluno estar logado e ter adicionado presenças/faltas na disciplina</p>
