@@ -10,7 +10,7 @@
 
 <b>Data:</b> 11/03 <br>
 
-<b>Local:</b> Casa do Emanoel <br>
+<b>Local:</b> Casa do Emanoel - Republica 9 Caudas<br>
 
 <b>Horário:</b> 08:00 ás 12:00
 
