@@ -19,6 +19,7 @@
 ### Backlog
 
 <ul>
+        <li> Modelagem do Processo </li>
 	<li> Análise de Mercado </li>
 	<li> Elicitação dos Requisitos</li>	
 	<li> Documento de Visão </li>
