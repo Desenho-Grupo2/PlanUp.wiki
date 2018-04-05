@@ -40,6 +40,10 @@ A camada de modelo é o lugar onde os dados são estruturados, consultados e val
 
 ![Diagrama de Pacotes](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/diagramaDePacotes.png) 
 
+## 4.2 Diagrama de Domínio
+
+![Diagrama de Domínio](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/dominio.jpeg)
+
 <p align="middle">Figura 2: Diagrama de Pacotes PlanUp</p>
 
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/diagramaDePacotes.png)
