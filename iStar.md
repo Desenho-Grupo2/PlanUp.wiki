@@ -1,1 +1,22 @@
 iStar
+
+Algumas metas foram pensadas para o projeto PlanUp, são elas:
+
+* Aluno consiga gerenciar suas faltas em uma disciplina;
+* Aluno consiga gerenciar as tarefas diárias;
+* Aluno consiga gerenciar seu desempenho semanal;
+* Aluno consiga gerenciar datas de entregas de trabalhos;
+* Aluno consiga gerenciar datas de provas;
+* Aluno consiga gerenciar seus dados pessoais;
+* Aluno consiga gerenciar suas notas;
+* Aluno consiga lembrar de seus compromissos;
+* Aluno consiga armazenar seus material de estudo;
+* Aluno tenha privacidade de seus dados;
+* Sistema seja de fácil utilização;
+* Sistema preencha dados da disciplina, presentes no Matricula Web (MW).
+
+Sendo o Aluno um ator e o Sistema um agente.
+
+
+
+![iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planUp-istar.jpg)
