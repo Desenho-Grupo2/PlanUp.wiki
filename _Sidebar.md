@@ -18,7 +18,7 @@
  * [Features](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features)
  * [NFR](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR) :cloud:
  * [Roadmap](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Roadmap) 
- * [iStar](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar)
+ * [iStar](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar) :star: 
 
 ### Planejamento de Sprints
  - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release)
