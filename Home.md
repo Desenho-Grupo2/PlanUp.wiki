@@ -1,5 +1,5 @@
 ## PLanUp
-Bem vindo a Wiki do PlanUp
+Bem vindo a Wiki do PlanUp.
 
 ## Equipe de Desenvolvimento /Gerencia
 | Nome |  Disciplina  |  E-mail  |   Github  |  
