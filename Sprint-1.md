@@ -12,7 +12,7 @@
 
 <b>Local:</b> Hangout <br>
 
-<b>Horário:</b> 21:00 as 23:00
+<b>Horário:</b> 21:00 ás 23:00
 
 <p align="justify"><b>Descrição:</b> A reunião semanal ocorreu na quarta pois foi o dia em que a maioria poderia se reunir para a realização do trabalho. Por motivos se presença, o inicio da Sprint foi dada dois dias depois do esperado. Na reunião foi verificado o que foi feito na Sprint 0 e o que deveria ser feito para a Sprint 1. Os artefatos que foram pauta dessa Sprint pode ser visto abaixo no tópico de "Backlog". </p>
 

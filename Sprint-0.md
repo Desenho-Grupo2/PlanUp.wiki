@@ -12,7 +12,7 @@
 
 <b>Local:</b> Casa do Emanoel <br>
 
-<b>Horário:</b> 08:00 as 12:00
+<b>Horário:</b> 08:00 ás 12:00
 
 <p align="justify"><b>Descrição:</b> A reunião semanal ocorreu no domingo pois foi o dia em que a maioria poderia se reunir para a realização do trabalho. Na reunião foi levantada as principais atividades que seriam feitas no projeto, bem como a metodologia a ser utilizada no grupo. Após debatida a metodologia, foi iniciado a modelagem do processo e as atividades e documentos a serem entregues. </p>
 
