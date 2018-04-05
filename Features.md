@@ -40,24 +40,24 @@
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Cadastrar perfil de aluno
+Descrição | Permite ao aluno realizar cadastro no site obtendo acesso as funcionalidades disponíveis apenas para usuários cadastrados.
 Valor agregado | Qual valor essa feature proporciona?
 
 <h3 name="E01F02"> Visualizar perfil de aluno</a>
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Visualizar perfil de aluno
+Descrição | Permite ao aluno visualizar as informações pessoais disponíveis no próprio perfil. Auxilia o aluno a gerenciar informações pessoais.
 Valor agregado | Qual valor essa feature proporciona?
 
 <h3 name="E01F03"> Editar perfil de aluno</a>
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Editar perfil de aluno
+Descrição | Permite ao aluno editar as informações pessoais do próprio perfil. Auxilia o aluno a gerenciar informações pessoais.
 Valor agregado | Qual valor essa feature proporciona?
 
 
@@ -65,8 +65,8 @@ Valor agregado | Qual valor essa feature proporciona?
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Deletar perfil de aluno
+Descrição | Permite ao aluno excluir completamente o pŕóprio perfil cadastrado no site. Auxilia o aluno a gerenciar informações pessoais.
 Valor agregado | Qual valor essa feature proporciona?
 
 
@@ -75,8 +75,8 @@ Valor agregado | Qual valor essa feature proporciona?
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Adicionar disciplina
+Descrição | Permite ao aluno adicionar manualmente uma nova disciplina ao conjunto das disciplinas que ele deseja gerenciar. Auxilia o aluno a garantir o autogerenciamento em uma disciplina cursada.
 Valor agregado | Qual valor essa feature proporciona?
 
 
@@ -85,8 +85,8 @@ Valor agregado | Qual valor essa feature proporciona?
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Visualizar informações de disciplina
+Descrição | Permite ao aluno visualizar todas as informações pertinentes a uma disciplina do conjunto de disciplinas que ele deseja gerenciar. Auxilia o aluno a garantir o autogerenciamento em uma disciplina cursada. 
 Valor agregado | Qual valor essa feature proporciona?
 
 
@@ -95,48 +95,48 @@ Valor agregado | Qual valor essa feature proporciona?
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Editar informações de disciplina
+Descrição | Permite ao aluno editar todas as informações pertinentes a uma disciplina do conjuntos de disciplinas que ele deseja gerenciar. Auxilia o aluno a garantir o autogerenciamento em uma disciplina cursada.
 Valor agregado | Qual valor essa feature proporciona?
 
 <h3 name="E02F04"> Remover disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Remover disciplina
+Descrição | Permite ao aluno excluir completamente uma disciplina do conjunto de disciplinas que ele deseja gerenciar. Auxilia o aluno a garantir o autogerenciamento em uma disciplina cursada.
 Valor agregado | Qual valor essa feature proporciona?
 
 <h3 name="E03F01"> Controlar assíduidade em disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Controlar assíduidade em disciplina
+Descrição | Permite ao aluno controlar a quantidade de presenças e faltas nas aulas presenciais de uma disciplina que ele deseja gerenciar. Auxilia o aluno a garantir o bom autogerenciamento em uma disciplina. 
 Valor agregado | Qual valor essa feature proporciona?
 
 <h3 name="E03F02"> Calcular rendimento em disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Calcular rendimento em disciplina
+Descrição | Permite ao aluno calcular o rendimento de estudo e realização de atividades em uma disciplina do conjunto de disciplinas que ele deseja gerenciar. Auxilia o aluno a garantir um bom autogerenciamento em relação ao rendimento em uma disciplina específica.
 Valor agregado | Qual valor essa feature proporciona?
 
 <h3 name="E03F03"> Gerar relatório de disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Gerar relatório de disciplina
+Descrição | Permite ao aluno gerar um relatório com informações completas sobre rendimento acadêmico de uma disciplina específica. Auxilia o aluno a garantir um bom autogerenciamento em relação a uma disciplina específica. 
 Valor agregado | Qual valor essa feature proporciona?
 
 <h3 name="E04F01"> Criar tarefa</a>
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Criar tarefa
+Descrição | Permite ao aluno criar uma tarefa a ser realizada em relação a uma disciplina específica. Auxilia o aluno a garantir um bom autogerenciamento em relação a realização de atividades em uma disciplina.
 Valor agregado | Qual valor essa feature proporciona?
 
 
@@ -144,8 +144,8 @@ Valor agregado | Qual valor essa feature proporciona?
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Visualizar tarefa
+Descrição | Permite o aluno visualizar uma tarefa na lista de tarefas de uma disciplina. Auxilia o aluno na realização de atividades de uma disciplina específica.
 Valor agregado | Qual valor essa feature proporciona?
 
 
@@ -153,6 +153,6 @@ Valor agregado | Qual valor essa feature proporciona?
 
 Campo       | Descrição
 ------------ | -------------
-Nome | Nome
-Descrição | Explicação curta do contexto e benefício da feature
+Nome | Excluir tarefa
+Descrição | Permite o aluno excluir completamente uma tarefa da lista de tarefas de uma disciplina. Auxilia o aluno a garantir um bom autogerenciamento em relação as atividades a serem realizadas para uma disciplina específica.
 Valor agregado | Qual valor essa feature proporciona?
