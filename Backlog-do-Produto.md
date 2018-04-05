@@ -20,5 +20,4 @@
 | Tipo de Estória | Pontuação Geral |
 | :---: | :---: |
 | Usuário | 94  |
-||+|
 | <b><i>Release </i></b> | 94 |
