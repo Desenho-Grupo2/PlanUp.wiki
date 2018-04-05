@@ -1,7 +1,7 @@
 ## Estórias de Usuário
 
 | Identificador | Estória | Pontuação | 
-| :---: | --- |  :---: | :---: |
+| :---: | --- |  :---: | 
 | <b><i>US01</i></b> | Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 | 
 | <b><i>US02</i></b> | Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas.| 8 | 
 | <b><i>US03</i></b> | Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 5 | 
