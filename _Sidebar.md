@@ -20,7 +20,9 @@
  * [Roadmap](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Roadmap) 
  * [iStar](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar) :star: 
 
-### Planejamento de Sprints
+***
+
+## Planejamento de Sprints
  - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release)
       - [Backlog do Produto](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Backlog-do-Produto/)
  * [Sprint 0](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-0)
