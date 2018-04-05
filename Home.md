@@ -2,7 +2,7 @@
 |---|:---:|---|--- |
 |Emanoel Belchior |Desenho de software|||  
 |Filipe Coelho|Desenho de software|||  
-|Igor Araújo|Desenho de software|igotaraujo97@gamil.com|[@zero101010](https://github.com/zero101010/)| 
+|Igor Araújo|Desenho de software|igotaraujo97@gmail.com|[@zero101010](https://github.com/zero101010/)| 
 |Iolane Andrade|Desenho de software|||   
 |Marlon Mendes |Desenho de software|||  
 |Rafael Bragança|Desenho de software|||
