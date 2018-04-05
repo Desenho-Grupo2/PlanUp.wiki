@@ -78,7 +78,7 @@ UnB - Universidade de Brasília
 
 ### 3.5.1 Equipe de Desenvolvimento/Gestão de Projeto
 
-|    **Representantes** | Emanoel Belchior <br> Filipe Coelho <br> Igor Araújo <br> Iolane Andrade <br> Leonardo Arthur <br> Marlon Mendes <br> Rafael Bragança <br> Ricardo Canela <br> Victor Mota |
+|    **Representantes** | Emanoel Belchior <br> Filipe Coelho <br> Igor Araújo <br> Iolane Andrade <br>  Marlon Mendes <br> Rafael Bragança <br> Ricardo Canela <br> Victor Mota |
 | :--- | :--- |
 | **Descrição** | Desenvolvedores/Gestores |
 | **Tipo** | Estudantes da Universidade de Brasília da Disciplina de Desenho e Arquitetura de Software. |
