@@ -4,4 +4,4 @@
 
 ![RoadMap](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/roadmap.png)
 
-[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/mtv.jpg) 
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/roadmap.png) 
