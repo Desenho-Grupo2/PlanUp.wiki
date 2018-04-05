@@ -1,5 +1,3 @@
-iStar
-
 Algumas metas foram pensadas para o projeto PlanUp, são elas:
 
 * Aluno consiga gerenciar suas faltas em uma disciplina;
