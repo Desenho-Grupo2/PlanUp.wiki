@@ -20,7 +20,7 @@
 
 ### Planejamento de Sprints
  - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release)
-      - [Backlog do Produto]()
+      - [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Backlog-do-Produto/)
   - [[Roadmap]]
  * [Sprint 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-1)
  * [Sprint 2](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-2) 
