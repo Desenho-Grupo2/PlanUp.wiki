@@ -1,10 +1,10 @@
-## PLanUp
-Bem vindo a Wiki do PlanUp.
+## PlanUp
+Bem vindo a Wiki do PlanUp, aplicação desenvolvida durante a disciplina de Arquitetura e Desenho de software para auxiliar os estudantes em seus planejamentos.
 
 ## Equipe de Desenvolvimento /Gerencia
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
-|Emanoel Belchior |Desenho de software|||  
+|Emanoel Belchior |Desenho de software|belchior.emanoel@gmail.com|[Nukdown](https://github.com/nukdown/)|  
 |Filipe Coelho|Desenho de software|||  
 |Igor Araújo|Desenho de software|igotaraujo97@gmail.com|[@zero101010](https://github.com/zero101010/)| 
 |Iolane Andrade|Desenho de software||[@IolaneAndrade](https://github.com/IolaneAndrade)|   
