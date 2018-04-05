@@ -19,8 +19,8 @@
  * [NFR](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR) :cloud: 
 
 ### Planejamento de Sprints
- - [Planejamento da Release](https://github.com/naiieandrade/2017.2-Desenho/wiki/Planejamento-da-Release)
-      - [Backlog do Produto](https://github.com/naiieandrade/2017.2-Desenho/wiki/Backlog-do-Produto)
+ - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release)
+      - [Backlog do Produto]()
   - [[Roadmap]]
  * [Sprint 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-1)
  * [Sprint 2](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-2) 
