@@ -23,7 +23,6 @@
 ### Planejamento de Sprints
  - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release)
       - [Backlog do Produto](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Backlog-do-Produto/)
-  
  * [Sprint 0](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-0)
  * [Sprint 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-1)
  * [Sprint 2](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-2) 
