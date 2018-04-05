@@ -1,4 +1,3 @@
-## PlanUp
 Bem vindo a Wiki do PlanUp, aplicação desenvolvida durante a disciplina de Arquitetura e Desenho de software para auxiliar os estudantes em seus planejamentos.
 
 ## Equipe de Desenvolvimento /Gerencia
