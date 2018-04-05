@@ -10,12 +10,3 @@
 
 
 
-Emanoel Belchior 
-Filipe Coelho 
-Igor Araújo 
-Iolane Andrade 
-Leonardo Arthur 
-Marlon Mendes 
-Rafael Bragança 
-Ricardo Canela 
-Victor Mota
