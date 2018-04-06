@@ -28,4 +28,4 @@
  * [Sprint 0](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-0)
  * [Sprint 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-1)
  * [Sprint 2](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-2) 
- * [Cronograma](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-2) 
+ * [Cronograma](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cronograma) 
