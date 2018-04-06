@@ -175,5 +175,5 @@ Os formulários serão aplicados, registrados, e analizados pela ferramenta [Goo
 #### 5.5 Excluir conta
 ![Prototipo5](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/excluirConta.png)
 
-### 5.6 Confirmação de exclusao de conta
+#### 5.6 Confirmação de exclusao de conta
 ![Prototipo6](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/confirmacaoExclusaoConta.png)
