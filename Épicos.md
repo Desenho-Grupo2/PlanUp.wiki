@@ -12,7 +12,7 @@
 
 <h3 name="E01"> E01 - Manter aluno</a>
 
- Para      | o usuário do sistema
+Para      | o usuário do sistema
 ------------ | -------------
 **Que**| deseja se cadastrar, visualizar, editar e excluir o perfil criado
 **O**| OpenUp
