@@ -9,6 +9,7 @@
 * [Elicitação de Requisitos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Elicita%C3%A7%C3%A3o-de-requisitos)
 * [Documento de Visão](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Documento-de-Vis%C3%A3o)
 * [Documento de Arquitetura](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Documento-de-Arquitetura)
+* [Protótipo de baixa fidelidade](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Elicita%C3%A7%C3%A3o-de-requisitos#5-prot%C3%B3tipo-de-baixa-fidelidade)
 
 ### Modelagem de Requisitos
  * [Modelagem do Processo](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelagem-do-Processo)
