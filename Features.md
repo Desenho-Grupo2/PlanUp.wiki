@@ -171,5 +171,30 @@ Benefício | Auxilia o aluno a garantir um bom autogerenciamento em relação as
 Campo       | Descrição
 ------------ | -------------
 Nome | Adicionar documentos na biblioteca
-Descrição | Permite o aluno adicionar arquivos digitais (.pdf, .csv, .docx etc) à sua biblioteca. 
+Descrição | Permite o aluno adicionar arquivos digitais (.pdf, .csv, .docx etc) à sua biblioteca e registrá-los de maneira persistente. 
 Benefício | Auxilia o aluno a manter arquivos relacionados a cada disciplina, de forma que ele tenha uma boa organização de materiais e não se confunda ou perda tempo na procura por materiais.
+
+<h3 name="E05F02"> E05F02 - Baixar documentos da biblioteca</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Baixar documentos da biblioteca
+Descrição | Permite o aluno baixar qualquer arquivo adicionado na sua biblioteca.
+Benefício | Permite o aluno ter a opção de baixar qualquer documento adicionado, a qualquer hora, de forma persistente.
+
+<h3 name="E05F03"> E05F03 - Adicionar link de vídeos e cursos na biblioteca</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Adicionar link de vídeos e cursos na biblioteca
+Descrição | Permite o aluno adicionar links (URIs/URLs) de vídeos (vídeo-aulas, tutoriais), cursos e demais materiais didáticos.
+Benefício | Auxilia o aluno a registrar e recuperar links úteis em relação ao seu objeto de aprendizado.
+
+
+<h3 name="E05F04"> E05F05 - Visualizar links de vídeos e cursos da biblioteca</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Visualizar links de vídeos e cursos da biblioteca
+Descrição | Permite o aluno visualizar os links adicionados para cada disciplina.
+Benefício | Permite o aluno ter acesso aos links adicionados de forma persistente e organizada.
