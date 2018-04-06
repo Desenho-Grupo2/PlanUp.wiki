@@ -6,39 +6,39 @@
 
 > [**E01F01 - Cadastrar perfil de aluno**](#E01F01)
 
-> [**E01F02 - Visualizar perfil de aluno**](E01F02)
+> [**E01F02 - Visualizar perfil de aluno**](#E01F02)
 
-> [**E01F03 - Editar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-editar-perfil-de-aluno)
+> [**E01F03 - Editar perfil de aluno**](#E01F03)
 
-> [**E01F04 - Deletar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-deletar-perfil-de-aluno)
+> [**E01F04 - Deletar perfil de aluno**](#E01F04)
 
-> [**E02F01 - Adicionar disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-adicionar-disciplina)
+> [**E02F01 - Adicionar disciplina**](#E02F01)
 
-> [**E02F02 - Visualizar informações de disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-visualizar-informa%C3%A7%C3%B5es-de-disciplina)
+> [**E02F02 - Visualizar informações de disciplina**](#E02F02)
 
-> [**E02F03 - Editar informações de disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-editar-informa%C3%A7%C3%B5es-de-disciplina)
+> [**E02F03 - Editar informações de disciplina**](#E02F03)
 
-> [**E02F04 - Remover disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-remover-disciplina)
+> [**E02F04 - Remover disciplina**](#E02F04)
 
-> [**E03F01 - Controlar frequência em disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-controlar-frequ%C3%AAncia-em-disciplina)
+> [**E03F01 - Controlar frequência em disciplina**](#E03F01)
 
-> [**E03F02 - Calcular rendimento em disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-calcular-rendimento-em-disciplina)
+> [**E03F02 - Calcular rendimento em disciplina**](#E03F02)
 
-> [**E03F03 - Gerar relatório de disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-gerar-relat%C3%B3rio-de-disciplina)
+> [**E03F03 - Gerar relatório de disciplina**](#E03F03)
 
-> [**E04F01 - Adicionar tarefa ao plano de estudos**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-adicionar-tarefa-ao-plano-de-estudos)
+> [**E04F01 - Adicionar tarefa ao plano de estudos**](#E04F01)
 
-> [**E04F02 - Visualizar tarefa no plano de estudos**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-visualizar-tarefa-no-plano-de-estudos)
+> [**E04F02 - Visualizar tarefa no plano de estudos**](#E04F02)
 
-> [**E04F03 - Excluir tarefa do plano de estudos**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
+> [**E04F03 - Excluir tarefa do plano de estudos**](#E04F03)
 
-> [**E05F01 -  Adicionar documentos na biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-e05f01---adicionar-documentos-na-biblioteca)
+> [**E05F01 -  Adicionar documentos na biblioteca**](#E05F01)
 
-> [**E05F02 -  Baixar documentos da biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-e05f02---baixar-documentos-da-biblioteca)
+> [**E05F02 -  Baixar documentos da biblioteca**](#E05F02)
 
-> [**E05F03 -  Adicionar link de vídeos e cursos na biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-e05f03---adicionar-link-de-v%C3%ADdeos-e-cursos-na-biblioteca)
+> [**E05F03 -  Adicionar link de vídeos e cursos na biblioteca**](#E05F03)
 
-> [**E05F04 -  Visualizar links de vídeos e cursos da biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-e05f04---visualizar-links-de-v%C3%ADdeos-e-cursos-da-biblioteca)
+> [**E05F04 -  Visualizar links de vídeos e cursos da biblioteca**](#E05F04)
 
 >
 
@@ -156,7 +156,6 @@ Nome | Visualizar tarefa no plano de estudos
 Descrição | Permite o aluno visualizar uma tarefa no plano de estudos. 
 Benefício | Auxilia o aluno na realização de atividades propostas para uma semana garantindo um bom autogerenciamento.
 
-
 <h3 name="E04F03"> E04F03 - Excluir tarefa do plano de estudos</a>
 
 Campo       | Descrição
@@ -164,7 +163,6 @@ Campo       | Descrição
 Nome | Excluir tarefa do plano de estudos
 Descrição | Permite o aluno excluir completamente uma tarefa do plano de estudos. 
 Benefício | Auxilia o aluno a garantir um bom autogerenciamento em relação as atividades a serem realizadas durante a semana de estudos.
-
 
 <h3 name="E05F01"> E05F01 - Adicionar documentos na biblioteca</a>
 
@@ -189,7 +187,6 @@ Campo       | Descrição
 Nome | Adicionar link de vídeos e cursos na biblioteca
 Descrição | Permite o aluno adicionar links (URIs/URLs) de vídeos (vídeo-aulas, tutoriais), cursos e demais materiais didáticos.
 Benefício | Auxilia o aluno a registrar e recuperar links úteis em relação ao seu objeto de aprendizado.
-
 
 <h3 name="E05F04"> E05F04 - Visualizar links de vídeos e cursos da biblioteca</a>
 
