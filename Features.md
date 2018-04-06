@@ -32,13 +32,13 @@
 
 > [**E04F03 - Excluir tarefa do plano de estudos**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
 
-> [**E05F01 -  Adicionar documentos na biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
+> [**E05F01 -  Adicionar documentos na biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-e05f01---adicionar-documentos-na-biblioteca)
 
-> [**E05F02 -  Baixar documentos da biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
+> [**E05F02 -  Baixar documentos da biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-e05f02---baixar-documentos-da-biblioteca)
 
-> [**E05F03 -  Adicionar link de vídeos e cursos na biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
+> [**E05F03 -  Adicionar link de vídeos e cursos na biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-e05f03---adicionar-link-de-v%C3%ADdeos-e-cursos-na-biblioteca)
 
-> [**E05F04 -  Visualizar links de vídeos e cursos da biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
+> [**E05F04 -  Visualizar links de vídeos e cursos da biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-e05f04---visualizar-links-de-v%C3%ADdeos-e-cursos-da-biblioteca)
 
 >
 
