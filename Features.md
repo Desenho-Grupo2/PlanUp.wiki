@@ -191,7 +191,7 @@ Descrição | Permite o aluno adicionar links (URIs/URLs) de vídeos (vídeo-aul
 Benefício | Auxilia o aluno a registrar e recuperar links úteis em relação ao seu objeto de aprendizado.
 
 
-<h3 name="E05F04"> E05F05 - Visualizar links de vídeos e cursos da biblioteca</a>
+<h3 name="E05F04"> E05F04 - Visualizar links de vídeos e cursos da biblioteca</a>
 
 Campo       | Descrição
 ------------ | -------------
