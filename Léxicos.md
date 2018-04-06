@@ -8,3 +8,4 @@
 | [L06](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/L%C3%A9xico-06) | **ira** |
 | [L07](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/L%C3%A9xico-07) | **tarefa** |
 | [L08](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/L%C3%A9xico-08) | **falta** |
+| [L09](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/L%C3%A9xico-09) | **disciplina** |

@@ -1,7 +1,7 @@
 | L04 | presença |
 |----------------|-----------------------------|
 | **Nome** | Presença |
-| **Noção** |  |
-| **Classificação** |  |
-| **Impacto(s)** | |
-| **Sinônimo(s)** |  |
+| **Noção** | Validação de sua presença em horário de aula |
+| **Classificação** | Objeto |
+| **Impacto(s)** | Um [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) consulta sua presença no sistema|
+| **Antônimo(s)** | contrario de falta |

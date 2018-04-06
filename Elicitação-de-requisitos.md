@@ -48,7 +48,10 @@ Requisitos não funcionais | Listar requisitos não funcionais.
 <p align="justify">O questionário será aplicado a um conjunto significativo dos usuários. Usuários não-alvo da aplicação não devem participar do questionário, ou suas respostas devem ser filtradas. O questionário terá objetivo principal de entender demandas não atendidas pelos competidores atuais do sistema e entender o ambiente e a frequência que o público alvo se dispõe em relação a utilizar o sistema proposto.</p>
 Os formulários serão aplicados, registrados, e analizados pela ferramenta [Google Forms](https://docs.google.com/forms/u/0/)
 
-### 2.4 Protótipos
+### 2.2 RichPicture
+<p align="justify">Seŕa elaborado um modelo RichPicture a fim de iniciar a elicitação de requisitos com todos os membros da equipe. Assim, todos os membros da equipe poderão explanar ideias acerca da visão do projeto.</p>
+
+### 2.3 Protótipos
 <p align="justify">Serão feito protótipos de baixa-fidelidade, em papel para validar hipóteses de como deve ser a interface gráfica da aplicação, bem como os fluxos principais dos usuários.</p>
  
 ## 3. Referência bibliográfica
@@ -148,3 +151,29 @@ Os formulários serão aplicados, registrados, e analizados pela ferramenta [Goo
 <p align="justify"> Com 56,2%, os alunos acreditam que um site pode ajuda-los para lembra-los de determinados trabalhos ou provas. </p>
 
 ![Questionário Resposta 9](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/9.png)
+
+### 4.4 RichPicture
+
+<p align="justify">RichPictures são representações pictóricas de sistemas ambientais ou sociais. Eles podem ajudar na organização situações complexas e identificar questões relevantes elicitação de requisitos junto aos stakeholders do projeto. É um modelo informal, sendo que sua intenção é que seja construído de junto com o cliente ao passo que é possível que ele entenda perfeitamente tudo o que é desenhado. Para o projeto OpenUp foi realizado um model RichPicture para a início da elicitação de requisitos, de modo que a equipe pode explanar algumas ideias para o projeto. Segue abaixo o RichPicture elaborado pela equipe.</p>
+
+![RichPicture](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/richpicture.jpeg)
+
+### 5. Protótipo de baixa fidelidade
+
+#### 5.1 Tela de Cadastro
+![Prototipo](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/Cadastro.png)
+
+#### 5.2 Usuário cadastrado com sucesso
+![Prototipo2](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/cadastradoComSucesso.png)
+
+#### 5.3 Tela de Login
+![Prototipo3](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/telaDeLogin.png)
+
+#### 5.4 Usuário logado
+![Prototipo4](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/usuarioLogado.png)
+
+#### 5.5 Excluir conta
+![Prototipo5](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/excluirConta.png)
+
+#### 5.6 Confirmação de exclusao de conta
+![Prototipo6](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/confirmacaoExclusaoConta.png)
