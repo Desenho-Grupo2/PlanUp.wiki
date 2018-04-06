@@ -16,9 +16,11 @@
  * [Léxicos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxicos)
  * [Épicos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos)
  * [Features](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features)
- * [NFR](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR) :cloud:
+ - [NFR](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR) :cloud:
+   - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR#vers%C3%A3o-1)
  * [Roadmap](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Roadmap) 
- * [iStar](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar) :star: 
+ - [iStar](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar) :star: 
+   - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar#vers%C3%A3o-1)
  - [Modelo de Domínio](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelo-de-Dom%C3%ADnio) 
     - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelo-de-Dom%C3%ADnio#vers%C3%A3o-1) 
 
