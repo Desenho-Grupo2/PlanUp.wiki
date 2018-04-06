@@ -32,6 +32,8 @@
 
 > [**E04F03 - Excluir tarefa do plano de estudos**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
 
+> [**E05F01 -  Adicionar documentos na biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
+
 >
 
 ***
@@ -156,3 +158,12 @@ Campo       | Descrição
 Nome | Excluir tarefa do plano de estudos
 Descrição | Permite o aluno excluir completamente uma tarefa do plano de estudos. 
 Benefício | Auxilia o aluno a garantir um bom autogerenciamento em relação as atividades a serem realizadas durante a semana de estudos.
+
+
+<h3 name="E05F01"> E05F01 - Adicionar documentos na biblioteca</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Adicionar documentos na biblioteca
+Descrição | Permite o aluno adicionar arquivos digitais (.pdf, .csv, .docx etc) à sua biblioteca. 
+Benefício | Auxilia o aluno a manter arquivos relacionados a cada disciplina, de forma que ele tenha uma boa organização de materiais e não se confunda ou perda tempo na procura por materiais.
