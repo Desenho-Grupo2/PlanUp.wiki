@@ -4,9 +4,9 @@
 
 ***
 
-> [**E01F01 - Cadastrar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-cadastrar-perfil-de-aluno)
+> [**E01F01 - Cadastrar perfil de aluno**](#E01F01)
 
-> [**E01F02 - Visualizar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-visualizar-perfil-de-aluno)
+> [**E01F02 - Visualizar perfil de aluno**](E01F02)
 
 > [**E01F03 - Editar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-editar-perfil-de-aluno)
 
