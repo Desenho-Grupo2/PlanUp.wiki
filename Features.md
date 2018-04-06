@@ -4,39 +4,39 @@
 
 ***
 
-> [**E01F01 - Cadastrar perfil de aluno**](#E01F01)
+> [**E01F01 - Cadastrar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-cadastrar-perfil-de-aluno)
 
-> [**E01F02 - Visualizar perfil de aluno**](#E01F02)
+> [**E01F02 - Visualizar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-visualizar-perfil-de-aluno)
 
-> [**E01F03 - Editar perfil de aluno**](#E01F03)
+> [**E01F03 - Editar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-editar-perfil-de-aluno)
 
-> [**E01F04 - Deletar perfil de aluno**](#E01F04)
+> [**E01F04 - Deletar perfil de aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-deletar-perfil-de-aluno)
 
-> [**E02F01 - Adicionar disciplina**](#E02F01)
+> [**E02F01 - Adicionar disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-adicionar-disciplina)
 
-> [**E02F02 - Visualizar informações de disciplina**](#E02F02)
+> [**E02F02 - Visualizar informações de disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-visualizar-informa%C3%A7%C3%B5es-de-disciplina)
 
-> [**E02F03 - Editar informações de disciplina**](#E02F03)
+> [**E02F03 - Editar informações de disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-editar-informa%C3%A7%C3%B5es-de-disciplina)
 
-> [**E02F04 - Remover disciplina**](#E02F04)
+> [**E02F04 - Remover disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-remover-disciplina)
 
-> [**E03F01 - Controlar assíduidade em disciplina**](#E03F01)
+> [**E03F01 - Controlar frequência em disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-controlar-frequ%C3%AAncia-em-disciplina)
 
-> [**E03F02 - Calcular rendimento em disciplina**](#E03F02)
+> [**E03F02 - Calcular rendimento em disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-calcular-rendimento-em-disciplina)
 
-> [**E03F03 - Gerar relatório de disciplina**](#E03F03)
+> [**E03F03 - Gerar relatório de disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-gerar-relat%C3%B3rio-de-disciplina)
 
-> [**E04F01 - Adicionar tarefa ao plano de estudos**](#E04F01)
+> [**E04F01 - Adicionar tarefa ao plano de estudos**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-adicionar-tarefa-ao-plano-de-estudos)
 
-> [**E04F02 - Visualizar tarefa no plano de estudos**](#E04F02)
+> [**E04F02 - Visualizar tarefa no plano de estudos**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-visualizar-tarefa-no-plano-de-estudos)
 
-> [**E04F03 - Excluir tarefa do plano de estudos**](#E04F03)
+> [**E04F03 - Excluir tarefa do plano de estudos**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features#-excluir-tarefa-do-plano-de-estudos)
 
 >
 
 ***
 
-<h3 name="E01F01"> Cadastrar perfil de aluno</a>
+<h3 name="E01F01"> E01F01 - Cadastrar perfil de aluno</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -44,7 +44,7 @@ Nome | Cadastrar perfil de aluno
 Descrição | Permite ao aluno realizar cadastro no site obtendo acesso a aplicação como um usuário cadastrado.
 Benefício | Proporciona a possibilidade do aluno utilizar plenamente o sistema, ou seja, com acesso a todas as funcionalidades disponíveis para usuários comuns. 
 
-<h3 name="E01F02"> Visualizar perfil de aluno</a>
+<h3 name="E01F02"> E01F02 - Visualizar perfil de aluno</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -52,7 +52,7 @@ Nome | Visualizar perfil de aluno
 Descrição | Permite ao aluno visualizar as informações pessoais disponíveis no próprio perfil. 
 Benefício | Auxilia o aluno a se autogerenciar com a disponibilidade completa das informações pessoais preenchidas durante a realização do cadastro.
 
-<h3 name="E01F03"> Editar perfil de aluno</a>
+<h3 name="E01F03"> E01F03 - Editar perfil de aluno</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -61,7 +61,7 @@ Descrição | Permite ao aluno editar as informações pessoais do próprio perf
 Benefício | Auxilia o aluno a se autogerenciar com a possibilidade de editar por completo todas as informações pessoais fornecidas durante o cadastro no sistema.
 
 
-<h3 name="E01F04"> Deletar perfil de aluno</a>
+<h3 name="E01F04"> E01F04 - Deletar perfil de aluno</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -71,7 +71,7 @@ Benefício | Proporciona ao aluno se autogerenciar, de modo que é possível que
 
 
 
-<h3 name="E02F01"> Adicionar disciplina</a>
+<h3 name="E02F01"> E02F01 - Adicionar disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -81,7 +81,7 @@ Benefício | Auxilia o aluno a garantir o autogerenciamento com a possibilidade 
 
 
 
-<h3 name="E02F02"> Visualizar informações de disciplina</a>
+<h3 name="E02F02"> E02F02 - Visualizar informações de disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -91,7 +91,7 @@ Benefício | Proporciona o aluno a garantia de autogerenciamento em uma discipli
 
 
 
-<h3 name="E02F03"> Editar informações de disciplina</a>
+<h3 name="E02F03"> E02F03 - Editar informações de disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -99,7 +99,7 @@ Nome | Editar informações de disciplina
 Descrição | Permite ao aluno editar todas as informações pertinentes a uma disciplina do conjuntos de disciplinas que ele deseja gerenciar. 
 Benefício | Auxilia o aluno a garantir o autogerenciamento em uma disciplina cursada ao editar qualquer informação correspondente a essa mesma matéria.
 
-<h3 name="E02F04"> Remover disciplina</a>
+<h3 name="E02F04"> E02F04 - Remover disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -107,7 +107,7 @@ Nome | Remover disciplina
 Descrição | Permite ao aluno excluir completamente uma disciplina do conjunto de disciplinas que ele deseja gerenciar. 
 Benefício | Auxilia o aluno a garantir o autogerenciamento em uma disciplina ao remover da lista de disciplinas cursadas caso ele já não participe mais desta mesma matéria.
 
-<h3 name="E03F01"> Controlar frequência em disciplina</a>
+<h3 name="E03F01"> E03F01 - Controlar frequência em disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -115,7 +115,7 @@ Nome | Controlar frequência em disciplina
 Descrição | Permite ao aluno controlar a quantidade de presenças e faltas nas aulas presenciais de uma disciplina que ele deseja gerenciar. 
 Benefício | Proporciona ao aluno a garantia de um bom autogerenciamento em uma disciplina com a possibilidade de controlar suas faltas para que possa evitar reprovação por escassez de presença. 
 
-<h3 name="E03F03"> Calcular rendimento em disciplina</a>
+<h3 name="E03F02"> E03F02 - Calcular rendimento em disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -123,7 +123,7 @@ Nome | Calcular rendimento em disciplina
 Descrição | Permite ao aluno calcular o rendimento de estudo e realização de atividades em uma disciplina do conjunto de disciplinas que ele deseja gerenciar. 
 Benefício | Auxilia o aluno a garantir um bom autogerenciamento em relação ao rendimento em uma disciplina específica com a possibilidade de o aluno verificar o cumprimento ou não das atividades colocadas no plano de estudo.
 
-<h3 name="E03F04"> Gerar relatório de disciplina</a>
+<h3 name="E03F03"> E03F03 - Gerar relatório de disciplina</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -131,7 +131,7 @@ Nome | Gerar relatório de disciplina
 Descrição | Permite ao aluno gerar um relatório com informações completas sobre rendimento acadêmico de uma disciplina específica.  
 Benefício | Auxilia o aluno a garantir um bom autogerenciamento em relação ao rendimento acadêmico em uma disciplina específica.
 
-<h3 name="E04F01"> Adicionar tarefa ao plano de estudos</a>
+<h3 name="E04F01"> E04F01 - Adicionar tarefa ao plano de estudos</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -140,7 +140,7 @@ Descrição | Permite ao aluno adicionar uma tarefa a ser realizada em relação
 Benefício | Auxilia o aluno a garantir um bom autogerenciamento em relação a realização de atividades semanais a serem realizadas.
 
 
-<h3 name="E04F02"> Visualizar tarefa no plano de estudos</a>
+<h3 name="E04F02"> E04F02 - Visualizar tarefa no plano de estudos</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -149,7 +149,7 @@ Descrição | Permite o aluno visualizar uma tarefa no plano de estudos.
 Benefício | Auxilia o aluno na realização de atividades propostas para uma semana garantindo um bom autogerenciamento.
 
 
-<h3 name="E04F03"> Excluir tarefa do plano de estudos</a>
+<h3 name="E04F03"> E04F03 - Excluir tarefa do plano de estudos</a>
 
 Campo       | Descrição
 ------------ | -------------
