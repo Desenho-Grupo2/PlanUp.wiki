@@ -19,6 +19,7 @@
  * [NFR](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR) :cloud:
  * [Roadmap](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Roadmap) 
  * [iStar](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar) :star: 
+ * [Modelo de Dominio](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelo-de-Dominio) 
 
 ***
 
