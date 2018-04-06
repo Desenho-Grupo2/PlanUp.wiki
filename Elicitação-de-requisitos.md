@@ -154,6 +154,6 @@ Os formulários serão aplicados, registrados, e analizados pela ferramenta [Goo
 
 ### 4.4 RichPicture
 
-RichPictures são representações pictóricas de sistemas ambientais ou sociais. Eles podem ajudar na organização situações complexas e identificar questões relevantes elicitação de requisitos junto aos stakeholders do projeto. É um modelo informal, sendo que sua intenção é que seja construído de junto com o cliente ao passo que é possível que ele entenda perfeitamente tudo o que é desenhado. Para o projeto OpenUp foi realizado um model RichPicture para a início da elicitação de requisitos, de modo que a equipe pode explanar algumas ideias para o projeto. Segue abaixo o RichPicture elaborado pela equipe.
+<p align="justify">RichPictures são representações pictóricas de sistemas ambientais ou sociais. Eles podem ajudar na organização situações complexas e identificar questões relevantes elicitação de requisitos junto aos stakeholders do projeto. É um modelo informal, sendo que sua intenção é que seja construído de junto com o cliente ao passo que é possível que ele entenda perfeitamente tudo o que é desenhado. Para o projeto OpenUp foi realizado um model RichPicture para a início da elicitação de requisitos, de modo que a equipe pode explanar algumas ideias para o projeto. Segue abaixo o RichPicture elaborado pela equipe.</p>
 
 ![RichPicture](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/richpicture.jpeg)
