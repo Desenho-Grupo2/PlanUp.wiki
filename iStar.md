@@ -16,5 +16,10 @@ Algumas metas foram pensadas para o projeto PlanUp, são elas:
 Sendo o Aluno um ator e o Sistema um agente.
 
 
+### Versão 1
 
 ![iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planUp-istar.jpg)
+
+Figura 1: iStar PlanUp v1.0
+
+[iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planUp-istar.jpg)
