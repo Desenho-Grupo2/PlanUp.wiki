@@ -4,7 +4,7 @@ Bem vindo a Wiki do PlanUp, aplicação desenvolvida durante a disciplina de Arq
 ## Equipe de Desenvolvimento /Gerencia
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
-|Emanoel Belchior |Desenho de software|belchior.emanoel@gmail.com|[Nukdown](https://github.com/nukdown/)|  
+|Emanoel Belchior |Desenho de software|belchior.emanoel@gmail.com|[@Nukdown](https://github.com/nukdown/)|  
 |Filipe Coelho|Desenho de software|filipekn4@gmail.com|[@FilipeKN4](https://github.com/FilipeKN4)|  
 |Igor Araújo|Desenho de software|igotaraujo97@gmail.com|[@zero101010](https://github.com/zero101010/)| 
 |Iolane Andrade|Desenho de software|[andrade.icaa@gmail.com](https://github.com/IolaneAndrade)|[@IolaneAndrade](https://github.com/IolaneAndrade)|   
