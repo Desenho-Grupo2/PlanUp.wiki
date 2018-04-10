@@ -26,8 +26,8 @@
 ### Backlog
 
 <ul>
-	<li> EP01FT01 - Manter Aluno </li>
-	<li> Documento de Arquitetura </li>	
-	<li> iStar </li>
-	<li> Roadmap </li>
+	<li> US02 </li>
+	<li> US06 </li>	
+	<li>  </li>
+	<li> US12 </li>
 </ul>
