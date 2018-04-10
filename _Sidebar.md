@@ -38,5 +38,5 @@
  * [Sprint 2](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-2) 
 ***
 ### Release 2
- * [Sprint 4](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-4)
+ * [Sprint 3](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-3)
 
