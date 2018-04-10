@@ -30,7 +30,13 @@
 ## Planejamento de Sprints :calendar: 
  - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release)
       - [Backlog do Produto](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Backlog-do-Produto/)
+      - [Cronograma](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cronograma) 
+***
+### Release 1
  * [Sprint 0](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-0)
  * [Sprint 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-1)
  * [Sprint 2](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-2) 
- * [Cronograma](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cronograma) 
+***
+### Release 2
+ * [Sprint 4](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-4)
+
