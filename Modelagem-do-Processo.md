@@ -109,6 +109,6 @@
 
 <p align="justify"> É a execução da sprint de desenvolvimento de algum artefato ou storie de usuário. </p>
 
-## 4.3.3 Plannning Review
+### 4.3.3 Plannning Review
 
 <p align="justify"> Este é o último passo no nível de time. Esta atividade tem por objetivo que os gerentes e desenvolvedores do projeto, reúnam aquilo que foi bom ou ruim na Sprint a fim de melhorar cada vez mais, alcançando assim cada vez mais produtividade. <b>Se ainda tiver alguma user storie a ser feita, este processo volta para a atividade de Detalhar User Stories. Se ainda tiver features a serem feitas, este processo volta para a atividade de Priorizar feature. Se ainda tiver épicos a serem feitos, esta atividade irá retornar para Selecionar e Detalhar Épicos. Caso não tenha mais épicos, este subprocesso chega ao fim. </b></p>
