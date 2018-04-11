@@ -10,7 +10,7 @@
 
 ![Subprocesso XP PlanUp](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/xp.jpg) 
 
-<p align="middle">Figura 1: Subprocesso XP PlanUp</p>
+<p align="middle">Figura 2: Subprocesso XP PlanUp</p>
 
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/xp.jpg)
 
