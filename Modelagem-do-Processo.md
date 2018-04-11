@@ -1,12 +1,18 @@
 # 1. Introdução
 
-<p align="justify"> O projeto PlanUP possui entre as suas atividades a modelagem do processo, processo este que será mostrado e detalhado a seguir: </p>
+<p align="justify"> O projeto PlanUP possui entre as suas atividades a modelagem do processo e o subprocesso, estes que serão mostrados e detalhados a seguir: </p>
 
-![Modelagem do Processo PlanUp](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/modelagemProcesso.png) 
+![Modelagem do Processo PlanUp](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/processo.jpeg) 
 
 <p align="middle">Figura 1: Modelagem do Processo PlanUp</p>
 
-[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/modelagemProcesso.png)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/processo.jpeg)
+
+![Subprocesso XP PlanUp](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/xp.jpg) 
+
+<p align="middle">Figura 1: Subprocesso XP PlanUp</p>
+
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/xp.jpg)
 
 # 2. Nível do Portfólio
 
@@ -87,20 +93,22 @@
 
 ## 4.1 Detalhar User Stories
 
-<p align="justify"> Nessa etapa do projeto, é necessário pegar o documento de features e separar em mais um nível, com a intenção de separar as features em porções ainda menores, facilitando assim a conclusão da mesma. Um conjunto de user stories compõem uma feature. </p>
+<p align="justify"> Nessa etapa do projeto, é necessário pegar o documento de features e separar em mais um nível, com a intenção de separar as features em porções ainda menores, facilitando assim a conclusão da mesma. Um conjunto de user stories compõem uma feature.</p>
 
 ## 4.2 Priorizar e Estimar User Stories
 
-<p align="justify"> Com as user stories detalhadas, o próximo passo é priorizá-las com o objetivo de entregar aquilo que mais entregue valor ao cliente do fim daquela sprint. E com o objetivo de separar com níveis de dificuldade para os desenvolvedores, os mesmos devem se reunir e estimar o nível de cada história. </p>
+<p align="justify"> Com as user stories detalhadas, o próximo passo é priorizá-las com o objetivo de entregar aquilo que mais entregue valor ao cliente do fim daquela sprint. E com o objetivo de separar com níveis de dificuldade para os desenvolvedores, os mesmos devem se reunir e estimar o nível de cada história. Ao fim dessa atividade, o processo segue para o subprocesso denominado XP.</p>
 
-### 4.2.1 Sprint Backlog
+## 4.3 Subprocesso XP
 
-<p align="justify"> Artefato que mostra as stories priorizadas, bem como as sprints em que elas serão feitas. </p>
+### 4.3.1 Escolher Duplas de Pareamento
 
-## 4.3 Executar Sprint
+<p align="justify"> Utilizando uma das práticas presentes no XP, esta atividade é resumida em os membros se reunirem e separarem duplas de desenvolvidos das features. Essa divisão pode ser feita por níveis de conhecimento ou por afinidade. </p>
+
+### 4.3.2 Executar Sprint
 
 <p align="justify"> É a execução da sprint de desenvolvimento de algum artefato ou storie de usuário. </p>
 
-## 4.4 Revisar Sprint
+## 4.3.3 Plannning Review
 
-<p align="justify"> Este é o último passo no nível de time. Esta atividade tem por objetivo que os gerentes e desenvolvedores do projeto, reúnam aquilo que foi bom ou ruim na Sprint a fim de melhorar cada vez mais, alcançando assim cada vez mais produtividade. <b>Se ainda tiver alguma user storie a ser feita, este processo volta para a atividade de Detalhar User Stories. Se ainda tiver features a serem feitas, este processo volta para a atividade de Priorizar feature. Se ainda tiver épicos a serem feitos, esta atividade irá retornar para Selecionar e Detalhar Épicos. Caso não tenha mais épicos, este processo chega ao fim. </b></p>
+<p align="justify"> Este é o último passo no nível de time. Esta atividade tem por objetivo que os gerentes e desenvolvedores do projeto, reúnam aquilo que foi bom ou ruim na Sprint a fim de melhorar cada vez mais, alcançando assim cada vez mais produtividade. <b>Se ainda tiver alguma user storie a ser feita, este processo volta para a atividade de Detalhar User Stories. Se ainda tiver features a serem feitas, este processo volta para a atividade de Priorizar feature. Se ainda tiver épicos a serem feitos, esta atividade irá retornar para Selecionar e Detalhar Épicos. Caso não tenha mais épicos, este subprocesso chega ao fim. </b></p>
