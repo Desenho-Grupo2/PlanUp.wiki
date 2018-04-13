@@ -3,7 +3,6 @@
 ### Definição de papeis e pareamento
 
 <b>Scrum Master:</b> Emanoel Belchior <br>
-<b>Time de desenvolvedores:</b> Emanoel Belchior <br>
 
 ### Período
 
