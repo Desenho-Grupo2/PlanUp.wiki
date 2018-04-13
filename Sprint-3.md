@@ -20,8 +20,8 @@
 |Filipe Coelho|:x:|
 |Igor Araújo|:x:|
 |Iolane Andrade|:heavy_check_mark:|
-|Marlon Mendes|:x:|
-|Rafael Bragança|:heavy_check_mark:|
+|Marlon Mendes|:heavy_check_mark:|
+|Rafael Bragança|:x:|
 |Victor Hugo|:heavy_check_mark:|
 
 <b>Data:</b> 09/04 <br>
