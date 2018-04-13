@@ -10,6 +10,18 @@
 
 [<b>Ata de reunião</b>](https://docs.google.com/document/d/1XV_tReV4V2H3HSgzedhEgYKDWVBHsobmLxgooOH5Ya0/edit)
 
+<b>Quadro de presença</b>
+
+|Nome|Presente|
+|----|----|
+|Emanoel Belchior|:heavy_check_mark:|
+|Filipe Coelho|:x:|
+|Igor Araújo|:x:|
+|Iolane Andrade|:heavy_check_mark:|
+|Marlon Mendes|:x:|
+|Rafael Bragança|:heavy_check_mark:|
+|Victor Hugo|:heavy_check_mark:|
+
 <b>Data:</b> 11/03 <br>
 
 <b>Local:</b> Republica 9 Caudas<br>
