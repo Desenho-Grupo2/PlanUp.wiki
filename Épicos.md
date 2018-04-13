@@ -34,7 +34,7 @@ Para       | o usuário do sistema
 
 <h3 name="E03"> E03 - Gerenciar disciplina</a>
 
-Para       | usuário do sistema
+Para       | o usuário do sistema
 ------------ | -------------
 **Que**| deseja controlar frequência, calcular rendimento e gerar um relatório de disciplina
 **O**| OpenUp
