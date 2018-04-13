@@ -15,10 +15,10 @@
 |Nome|Presente|
 |----|----|
 |Emanoel Belchior|:heavy_check_mark:|
-|Filipe Coelho|:x:|
-|Igor Araújo|:x:|
+|Filipe Coelho|:heavy_check_mark:|
+|Igor Araújo|:heavy_check_mark:|
 |Iolane Andrade|:heavy_check_mark:|
-|Marlon Mendes|:x:|
+|Marlon Mendes|:heavy_check_mark:|
 |Rafael Bragança|:heavy_check_mark:|
 |Victor Hugo|:heavy_check_mark:|
 
