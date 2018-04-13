@@ -10,6 +10,18 @@
 
 [<b>Ata de reunião</b>](https://docs.google.com/document/d/16lKEuc-m6aKxh8bgwQnUvgCSmfFwjPTDvKVCZ8yig5c/edit?usp=sharing)
 
+<b>Quadro de presença</b>
+
+|Nome|Presente|
+|----|----|
+|Emanoel Belchior|:heavy_check_mark:|
+|Filipe Coelho|:x:|
+|Igor Araújo|:x:|
+|Iolane Andrade|:heavy_check_mark:|
+|Marlon Mendes|:x:|
+|Rafael Bragança|:heavy_check_mark:|
+|Victor Hugo|:heavy_check_mark:|
+
 <b>Data:</b> 21/03 <br>
 
 <b>Local:</b> Hangout <br>
