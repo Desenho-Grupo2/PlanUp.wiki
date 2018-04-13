@@ -12,6 +12,18 @@
 
 [<b>Ata de reunião</b>]()
 
+<b>Quadro de presença</b>
+
+|Nome|Presente|
+|----|----|
+|Emanoel Belchior|:heavy_check_mark:|
+|Filipe Coelho|:x:|
+|Igor Araújo|:x:|
+|Iolane Andrade|:heavy_check_mark:|
+|Marlon Mendes|:x:|
+|Rafael Bragança|:heavy_check_mark:|
+|Victor Hugo|:heavy_check_mark:|
+
 <b>Data:</b> 09/04 <br>
 
 <b>Local:</b> FGA <br>
