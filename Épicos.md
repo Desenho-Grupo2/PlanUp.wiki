@@ -2,11 +2,11 @@
 
 ## Índice
 
-> [**E01 - Manter aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos/_edit#e01---manter-aluno)  
-> [**E02 - Manter disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos/_edit#e02---manter-disciplina)  
-> [**E03 - Gerenciar disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos/_edit#e03---gerenciar-disciplina)  
-> [**E04 - Manter tarefa**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos/_edit#e04---manter-tarefa)  
-> [**E05 - Gerenciar biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos/_edit#e05---gerenciar-biblioteca)
+> [**E01 - Manter aluno**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos#-e01---manter-aluno)  
+> [**E02 - Manter disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos#-e02---manter-disciplina)  
+> [**E03 - Gerenciar disciplina**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos#-e03---gerenciar-disciplina)  
+> [**E04 - Manter tarefa**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos#-e04---manter-tarefa)  
+> [**E05 - Gerenciar biblioteca**](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos#-e05---gerenciar-biblioteca)
 
 
 
