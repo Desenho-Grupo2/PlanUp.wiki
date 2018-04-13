@@ -36,7 +36,7 @@
 
 <ul>
 	<li> US02 </li>
-	<li> US06 </li>	
-	<li>  </li>
+	<li> US03 </li>	
+	<li> US06 </li>
 	<li> US12 </li>
 </ul>
