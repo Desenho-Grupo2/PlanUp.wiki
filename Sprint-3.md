@@ -1,5 +1,3 @@
-.# Sprint 4
-
 ## Planejamento da Sprint
 
 ### Definição de papeis e pareamento
