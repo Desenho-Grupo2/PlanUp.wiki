@@ -36,11 +36,13 @@
 
 > [**E05F02 -  Baixar documentos da biblioteca**](#E05F02)
 
-> [**E05F03 -  Adicionar link de vídeos e cursos na biblioteca**](#E05F03)
+> [**E05F03 -  Remover documentos da biblioteca**](#E05F03)
 
-> [**E05F04 -  Visualizar links de vídeos e cursos da biblioteca**](#E05F04)
+> [**E05F04 -  Adicionar link de vídeos e cursos na biblioteca**](#E05F04)
 
->
+> [**E05F05 -  Visualizar links de vídeos e cursos da biblioteca**](#E05F05)
+
+> [**E05F06 -  Remover links de vídeos e cursos da biblioteca**](#E05F06)
 
 ***
 
