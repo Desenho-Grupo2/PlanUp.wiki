@@ -180,7 +180,15 @@ Nome | Baixar documentos da biblioteca
 Descrição | Permite o aluno baixar qualquer arquivo adicionado na sua biblioteca.
 Benefício | Permite o aluno ter a opção de baixar qualquer documento adicionado, a qualquer hora, de forma persistente.
 
-<h3 name="E05F03"> E05F03 - Adicionar link de vídeos e cursos na biblioteca</a>
+<h3 name="E05F03"> E05F03 - Remover documentos da biblioteca</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Remover documentos da biblioteca
+Descrição | Permite o aluno remover qualquer arquivo adicionado na sua biblioteca.
+Benefício | Permite o aluno ter a opção de remover qualquer documento adicionado na biblioteca da disciplina específica.
+
+<h3 name="E05F04"> E05F04 - Adicionar link de vídeos e cursos na biblioteca</a>
 
 Campo       | Descrição
 ------------ | -------------
@@ -188,10 +196,18 @@ Nome | Adicionar link de vídeos e cursos na biblioteca
 Descrição | Permite o aluno adicionar links (URIs/URLs) de vídeos (vídeo-aulas, tutoriais), cursos e demais materiais didáticos.
 Benefício | Auxilia o aluno a registrar e recuperar links úteis em relação ao seu objeto de aprendizado.
 
-<h3 name="E05F04"> E05F04 - Visualizar links de vídeos e cursos da biblioteca</a>
+<h3 name="E05F05"> E05F05 - Visualizar links de vídeos e cursos da biblioteca</a>
 
 Campo       | Descrição
 ------------ | -------------
 Nome | Visualizar links de vídeos e cursos da biblioteca
 Descrição | Permite o aluno visualizar os links adicionados para cada disciplina.
 Benefício | Permite o aluno ter acesso aos links adicionados de forma persistente e organizada.
+
+<h3 name="E05F06"> E05F06 - Remover links de vídeos e cursos da biblioteca</a>
+
+Campo       | Descrição
+------------ | -------------
+Nome | Remover links de vídeos e cursos da biblioteca
+Descrição | Permite o aluno Remover os links adicionados para cada disciplina.
+Benefício | Permite o aluno remover os links adicionados na biblioteca da disciplina específica.
