@@ -13,7 +13,7 @@
 | <b><i>US09</i></b> | Eu como sistema desejo calcular a produtividade nas disciplinas, para que o usuário saiba como está nas disciplinas. | 13 |
 | <b><i>US10</i></b> | Eu como aluno desejo ter a opção de gerar relatório por disciplina, para que eu saiba como estou em cada disciplina. | 8 | 
 | <b><i>US11</i></b> | Eu como sistema desejo notificar a presença ao aluno, para que o mesmo saiba a quantidade de vezes que ele faltou em uma matéria. | 8 | 
-| <b><i>US12</i></b> | Eu como administrador desejo criar a opção de login, para que os alunos consigam utilizar os recursos do sistema. | 8 |
+| <b><i>US12</i></b> | Eu como sistema desejo criar a opção de login, para que os alunos consigam utilizar os recursos do sistema. | 8 |
 | <b><i>US13</i></b> | Eu como aluno desejo poder excluir o meu próprio perfil, para que desvincule minha conta do sistema. | 8 | 
 | <b><i>US14</i></b> | Eu como aluno desejo poder editar o meu próprio perfil, para que atualize minhas informações no sistema. | 8 | 
 
