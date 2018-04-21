@@ -10,7 +10,7 @@
 
 ### Reunião / Sprint Planning
 
-[<b>Ata de reunião</b>](https://docs.google.com/document/d/1w2UHzbO_mZYDteW9lVBS7A3e_hgHOS8_o_2nEo7eVqM/edit)
+[<b>Ata de reunião</b>](https://docs.google.com/document/d/1w2UHzbO_mZYDteW9lVBS7A3e_hgHOS8_o_2nEo7eVqM/edit?usp=sharing)
 
 <b>Quadro de presença</b>
 
