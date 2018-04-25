@@ -24,7 +24,10 @@
    - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar#vers%C3%A3o-1)
  - [Modelo de Domínio](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelo-de-Dom%C3%ADnio) 
     - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelo-de-Dom%C3%ADnio#vers%C3%A3o-1)
- - [Diagrama de Sequência](https://github.com/Desenho-Grupo2/PlanUp/wiki/Diagrama-de-Sequ%C3%AAncia) :traffic_light: 
+ - [Diagrama de Sequência](https://github.com/Desenho-Grupo2/PlanUp/wiki/Diagrama-de-Sequ%C3%AAncia) :traffic_light:
+ 
+### Pós-Rastreabilidade
+ - [Matriz forward-from](https://github.com/Desenho-Grupo2/PlanUp/wiki/Matrizes-de-rastreabilidade)
 
 ***
 
