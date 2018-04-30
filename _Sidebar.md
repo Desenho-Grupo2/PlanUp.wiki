@@ -27,7 +27,7 @@
  - [Diagrama de Sequência](https://github.com/Desenho-Grupo2/PlanUp/wiki/Diagrama-de-Sequ%C3%AAncia) :traffic_light:
  
 ### Pós-Rastreabilidade
- - [Matriz forward-from](https://github.com/Desenho-Grupo2/PlanUp/wiki/Matrizes-de-rastreabilidade)
+ - [Matriz forward-from](https://github.com/Desenho-Grupo2/PlanUp/wiki/Matriz-forward-from)
 
 ***
 
