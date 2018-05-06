@@ -20,11 +20,11 @@
 	<b>Cenário 002</b> <br>
 <b>***************</b> <br>
 
-<p align="justify"><b>Título:</b> Fazer Login </p> 
-<p align="justify"><b>Objetivo:</b> Realizar login no sistema. </p> 
-<p align="justify"><b>Contexto:</b> O usuário deseja usufruir dos recursos do sistema, mas para isso precisa realizar o login no sistema antes.</p> 
-<p align="justify"><b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) </p> 
-<p align="justify"><b>Episódios:</b> <ul>
+<b>Título:</b> Fazer Login </p> 
+<b>Objetivo:</b> Realizar login no sistema. </p> 
+<b>Contexto:</b> O usuário deseja usufruir dos recursos do sistema, mas para isso precisa realizar o login no sistema antes.</p> 
+<b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) </p> 
+<b>Episódios:</b> <ul>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja realizar o login para aproveitar do sistema.</li>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/), que agora possui o registro no sistema, deseja realizar login.</li>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) vai a página de login.</li>
@@ -33,7 +33,7 @@
 										<li>Caso seu login ou senha não estejam no sistema, será mostrada uma mensagem de erro o alertando que algo relacionado a sua tentativa de login está errada.</li>
 										<li>[Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) cadastrado no sistema.</li>
 									</ul> </p>
-<p align="justify"><b>Pré-Condições:</b> </p>
+<b>Pré-Condições:</b> </p>
 
 <b>***************</b><br> 
 	<b>Cenário 003</b> <br>
