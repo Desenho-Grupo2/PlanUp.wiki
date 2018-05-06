@@ -3,10 +3,11 @@
 <b>***************</b> <br>
 
 <b>Título:</b>Manter [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) </p>  
-<b>Objetivo:</b>Criar as condições necessárias para que o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) consiga se cadastrar, alterar seu registro e excluir seu registro do sistema.</p> 
+<b>Objetivo: </b>Criar as condições necessárias para que o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) consiga se cadastrar, alterar seu registro e excluir seu registro do sistema.
+
 <b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) precisa se cadastrar no sistema para usufruir dos recursos do mesmo
-</p> 
-<b>Atores:</b>[Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) </p> 
+<b>Atores:</b>[Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)  
+
 <b>Episódios:</b> <ul>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) para usufruir dos recursos do sistema precisa estar logado.</li>		
 										<li>Para realizar login, ele precisa está cadastrado no sistema.</li>
@@ -42,7 +43,7 @@
 <b>Título:</b> Visualizar Perfil </p> 
 <b>Objetivo:</b> Visualizar o perfil do [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) no sistema. </p> 
 <b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) com o objetivo de visualizar seus dados no sistema, possui a opção de visualizar seu perfil, assim podendo alterar algo que não esteja de acordo com seu desejo. </p> 
-<b>Atores:</b> Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) </p> 
+<b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) </p> 
 <b>Episódios:</b> <ul>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) após ter realizado o login com sucesso no sistema, agora poderá visualizar suas informações cadastradas no sistema.</li>
 										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje, o mesmo poderá além de visualizar suas informações, poderá alterá-las bem como se excluir do sistema.</li>
@@ -122,7 +123,7 @@
 <b>Episódios:</b> <ul>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere suas notas no sistema.</li>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) escolhe o tipo de cálculo que é utilizado na disciplina.</li>
-										<li>O aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere as notas no sistema.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere as notas no sistema.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter disciplinas cadastradas no sistema.</p>
 
