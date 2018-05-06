@@ -5,7 +5,7 @@
 | 06/05/2018 | 1.0 | Adicionando template | Marlon Mendes |
 
 ## Sumário
-1. [Introdução]()
+1. [Introdução](#1---introdução)
 2. [Itens de configuração]()
 3. [Ferramentas]()
 4. [Repositório de código]()
@@ -22,6 +22,8 @@
 7. [Referências]()
 
 ## 1 - Introdução
+
+O objetivo deste plano é orientar contribuidores sobre como contribuir com o projeto, considerando todas as convenções e padrões internos a equipe bem como as ferramentas utilizadas no processo.
 
 ## 2 - Itens de configuração
 
