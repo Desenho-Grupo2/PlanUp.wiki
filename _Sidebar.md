@@ -36,13 +36,17 @@
       - [Backlog do Produto](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Backlog-do-Produto/)
       - [Cronograma](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cronograma) :calendar: 
 ***
-### Release 1
+### Sprints
  * [Sprint 0](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-0)
  * [Sprint 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-1)
  * [Sprint 2](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-2) 
  * [Sprint 3](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-3)
  * [Sprint 4](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Sprint-4)
 ***
-### Release 2
+
+#### **Padrões de Projeto**
+
+* **Padrões GOFs**
+  - [Command](#)
  
 
