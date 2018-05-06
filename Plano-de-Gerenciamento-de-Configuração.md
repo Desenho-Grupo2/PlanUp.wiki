@@ -27,21 +27,36 @@ O objetivo deste plano é orientar contribuidores sobre como contribuir com o pr
 
 ## 2 - Itens de configuração
 
+Serão tratados como itens de configuração para este projeto o **código** e a **documentação** que o acompanha. Descrimina-se abaixo os itens de configuração para os quais faremos a manutenção e gerenciamento.
+* **Documento**: Arquivo de texto contendo planejamentos, descrição do produto e projeto, relatos de reunião ou do fluxo de projeto.
+* **Código**: Artefato composto por um conjunto de arquivos de texto, contendo código de uma ou mais linguagens de programação ou marcação.
+
 ## 3 - Ferramentas
 
 |Ferramenta | Descrição de Uso|
 |:----:|:---------:|
 |Git| Ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código|
-|Github| Responsável pela hospedagem do código fonte, documentações e outros itens do projeto|
+|Github| Responsável pela hospedagem do código fonte, documentações, manuntenção de artefatos de requisitos e todos os outros artefatos do projeto |
 |Docker| Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade |
 |Travis CI| Ferramenta para auxiliar na integração contínua no repositório do GitHub |
-|Code Climate| Ferramenta para verificação da qualidade do código |
+|Code Climate| Ferramenta para verificação da qualidade estática de código |
+| Telegram | Ferramenta de comunicação interna da equipe e monitoramento do status do repositório (builds, commits, issues etc) |
+| Astah | Criação de diagramas utilizando UML, como Diagrama de Classe, por exemplo. |
 
 ## 4 - Repositório de código
 
 ### 4.1 - Política de Commits
 
+As mensagens de commit devem ser escritas de forma objetiva, curta e utilizando o idioma inglês. A mensagem deve explicar brevemente o conteúdo do commit.
+
 ### 4.2 - Política de Branches
+
+| Branch | Descrição |
+|:----:|:---------:|
+| master | Código que está em produção. |
+| development | Código estável, e de desenvolvimento. Sua upstream é a `master`. Desenvolvimento de novas funcionalidades devem partir da branch `development` |
+| feature_* | Branches que começam com o nome `feature_` são exclusivas para desenvolvimento de novas features. São branches criadas a partir da `development` |
+| hotfix_* | Branches que começam com o nome `hotfix_` são exclusivas para correção de bugs encontrados na `master`. |
 
 ### 4.3 - Padrões para criação e uso das branches
 
