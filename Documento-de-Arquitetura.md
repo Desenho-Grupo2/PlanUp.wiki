@@ -63,3 +63,11 @@ A camada de modelo é o lugar onde os dados são estruturados, consultados e val
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/casosDeUso.jpg)
 
 <p align="justify"> Utilizamos a diagramação de casos de uso para exemplificar melhor as features do nosso sistema. Essas features estarão presentes no <a href="https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features">Documento de Features </a>. e os cenários de cada feature está presente em  <a href="https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cen%C3%A1rios">Cenários </a>.</p>
+
+## 5.1 Diagrama de Classes
+
+![Diagrama de Classes](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planupClasses.png) 
+
+<p align="middle">Figura 5: Diagrama de Classes PlanUp</p>
+
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planupClasses.png)
