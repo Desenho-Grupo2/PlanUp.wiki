@@ -46,6 +46,4 @@
 
 #### **Padrões de Projeto**
 
-* **GOFs** (https://github.com/Desenho-2-2017/Ecom_merci/wiki/GOFs)
- 
-
+* [GOFs](https://github.com/Desenho-2-2017/Ecom_merci/wiki/GOFs)
