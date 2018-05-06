@@ -30,6 +30,10 @@
  - [Matriz forward-from](https://github.com/Desenho-Grupo2/PlanUp/wiki/Matriz-forward-from)
 
 ***
+## Planos de Gerenciamento
+
+ * [Plano de Gerenciamento de Configuração
+](https://github.com/Desenho-Grupo2/PlanUp/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 
 ## Planejamento de Sprints :repeat_one:   
  - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release) 
