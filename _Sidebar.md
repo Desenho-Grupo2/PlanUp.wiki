@@ -46,7 +46,6 @@
 
 #### **Padrões de Projeto**
 
-* **Padrões GOFs**
-  - [Command](#)
+* **GOFs** (https://github.com/Desenho-2-2017/Ecom_merci/wiki/GOFs)
  
 
