@@ -51,6 +51,10 @@ As mensagens de commit devem ser escritas de forma objetiva, curta e utilizando 
 
 ### 4.2 - Política de Branches
 
+### 4.3 - Padrões para criação e uso das branches
+
+O nome de todas as branches devem ser escritas em letras `minúsculas` e em `snake_case`.
+
 | Branch | Descrição |
 |:----:|:---------:|
 | master | Código que está em produção. |
@@ -58,25 +62,51 @@ As mensagens de commit devem ser escritas de forma objetiva, curta e utilizando 
 | feature_* | Branches que começam com o nome `feature_` são exclusivas para desenvolvimento de novas features. São branches criadas a partir da `development` |
 | hotfix_* | Branches que começam com o nome `hotfix_` são exclusivas para correção de bugs encontrados na `master`. |
 
-### 4.3 - Padrões para criação e uso das branches
-
 #### 4.3.1 Padrões para Casos de Uso
 
+**Nome da branch:** `feature_` + `nome_do_caso_de_uso`
+
+**Exemplo:** `feature_create_user`
+
 #### 4.3.2 Padrões para Histórias de Usuário
+
+
+**Nome da branch:** `feature_` + `nome_do_caso_da_historia`
+
+**Exemplo:** `feature_delete_user`
 
 #### 4.3.3 Padrões para Correções e configuração
 
 #### 4.3.4 Padrões para Issues
 
+Issues devem ser escritas em português.
+
+| Issue | Descrição |
+|:----:|:---------:|
+| Histórias de usuário | `USXX - Descrição`<br>  **Exemplo:** `US06 - Aluno gerenciar suas disciplinas` |
+| Demtórias issues | As demais issues não possuem um tamplte pois podem ser utilizadas para fins muito específicos, como por exemplo ajustar um diagrama, devem entretanto ser escritas em português, serem curtas e objetivas |
+
 ### 4.4 - Política de aprovação
 
+| Issue | Descrição |
+|:----:|:---------:|
+| `master` | A única forma de modificar a `master` é por meio de *pull requests*. Estes pull requests devem ser revisados e aprovados por pelo menos dois (2) desenvolvedores para que o pull requests seja aceito. Além disso, a build deve ser sucesso na integração contínua. |
+| Demais branches | Aprovação automática: basta ser sucesso nos ambientes de integração contínua. |
+
 ### 4.5 - Versionamento de código
+
+Apenas [este](https://github.com/Desenho-Grupo2/PlanUp) repositório no Github.
 
 ## 5 - Repositório de documentação
 
 ### 5.1 - Versionamento de documentos
 
+Apenas o repositório da [wiki](https://github.com/Desenho-Grupo2/PlanUp/wiki) no Github.
+
 ## 6 - Monitoramento e controle
+
+O monitoramento do repositório princial é majoritariamente monitorado automáticamente através da Integração Contínua. A integração contínua também é responsável por notificar via `Telegram` e `email` caso alguma build não tenha sucesso. Além disso, o código também é constantemente monitorado através dos `pull requests`.
+Em geral o controle é feito manualmente pela equipe de desenvolvimento, assim como o monitoramento e controle de todos os documentos.
 
 ## 7 - Referências
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
