@@ -18,8 +18,18 @@ Sendo o Aluno um ator e o Sistema um agente.
 
 ### Versão 1
 
-![iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planUp-istar.jpg)
+![iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/planUp-istar.jpg)
 
 Figura 1: iStar PlanUp v1.0
 
-[iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planUp-istar.jpg)
+[imagem ampliada](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/planUp-istar.jpg)
+
+
+### Versão 2
+
+![iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/istar-v2.jpg)
+
+Figura 2: iStar PlanUp v2.0
+
+[imagem ampliada](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/istar-v2.jpg)
+
