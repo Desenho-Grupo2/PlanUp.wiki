@@ -146,14 +146,14 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Manter Tarefa</p> 
-<b>Objetivo:</b> Auxiliar o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) em suas tarefas diárias escolares.</p> 
-<b>Contexto:</b> Com o intuito de facilitar o seu agendamento de tarefas, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja uma área onde poderá ser criadas tarefas que lhe ajude a lembrar dos trabalhos e provas.</p> 
+<b>Objetivo:</b> Auxiliar o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) em suas [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) diárias escolares.</p> 
+<b>Contexto:</b> Com o intuito de facilitar o seu agendamento de [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07), o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja uma área onde poderá ser criadas [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) que lhe ajude a lembrar dos trabalhos e provas.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
-										<li>Como primeiro passo, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) vai até a opção de criar uma tarefa.</li>
-										<li>Após ter criado uma tarefa com sucesso, vê se a mesma está na página de tarefas com as mesmas informações que colocou anteriormente.</li>
-										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje alterar alguma informação da tarefa, o mesmo basta clicar na tarefa e alterar o que desejar.</li>
-										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje excluir uma tarefa, está opção também será fornecida.</li>
+										<li>Como primeiro passo, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) vai até a opção de criar uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07).</li>
+										<li>Após ter criado uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) com sucesso, vê se a mesma está na página de [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) com as mesmas informações que colocou anteriormente.</li>
+										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje alterar alguma informação da [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07), o mesmo basta clicar na [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) e alterar o que desejar.</li>
+										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje excluir uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07), está opção também será fornecida.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado</p>
 
@@ -162,12 +162,12 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Visualizar Tarefas</p> 
-<b>Objetivo:</b> Visualizar as tarefas que o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já cadastrou.</p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) após ter criado uma tarefa, deseja visualizar esta tarefa.</p> 
+<b>Objetivo:</b> Visualizar as [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) que o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já cadastrou.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) após ter criado uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07), deseja visualizar esta [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07).</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já criou uma tarefa</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja visualizar sua(s) tarefa(s)</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já criou uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja visualizar sua(s) [tarefa(s)](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)(s)</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado</p>
 
@@ -176,15 +176,15 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Notificar Tarefas</p> 
-<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) ser notificado sobre as tarefas cadastradas.</p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) ser notificado sobre as tarefas que ele cadastrou e que o prazo de expiração está próximo.</p> 
+<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) ser notificado sobre as [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) cadastradas.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) ser notificado sobre as [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) que ele cadastrou e que o prazo de expiração está próximo.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/),Sistema</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já criou uma tarefa</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja visualizar receber notificações sobre suas tarefas</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já criou uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja visualizar receber notificações sobre suas [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)</li>
 										<li>O sistema manda notificações sobre as atividades cadastradas que estão prestes a serem expiradas</li>
 									</ul> </p>
-<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter cadastrado uma tarefa</p>
+<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter cadastrado uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)</p>
 
 <b>***************</b><br> 
 	<b>Cenário 013</b> <br>
