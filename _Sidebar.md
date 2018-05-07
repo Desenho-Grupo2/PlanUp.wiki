@@ -22,6 +22,7 @@
  * [Roadmap](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Roadmap) 
  - [iStar](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar) :star: 
    - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar#vers%C3%A3o-1)
+   - [versão 2](https://github.com/Desenho-Grupo2/PlanUp/wiki/iStar#vers%C3%A3o-2)
  - [Modelo de Domínio](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelo-de-Dom%C3%ADnio) 
     - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelo-de-Dom%C3%ADnio#vers%C3%A3o-1)
  - [Diagrama de Sequência](https://github.com/Desenho-Grupo2/PlanUp/wiki/Diagrama-de-Sequ%C3%AAncia) :traffic_light:
