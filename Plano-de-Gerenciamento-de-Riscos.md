@@ -132,7 +132,7 @@ Diante dos riscos a que qualquer projeto encontra-se exposto, torna-se necessár
 |Atrasao na entrega de tarefas|alto|esperado|Utilização de um cronograma com atribuição de tempo suficiente|Reavaliar cronograma e demonstrar a importância do cumprimento dos prazos|25|
 |Equipe ser auto gerenciável|alto|moderado|Definir um PO e ScrumMaster|Gerenciamento e cobrança para a entrega das histórias por parte do PO e scrum master|15|
 
-# 6 - Referências Bibliográficas
+# 6 - Referências
 
 * Gerenciamento de riscos para projetos de software. Disponível em<https://www.elirodrigues.com/2013/09/21/gerenciamento-de-riscos-ear-para-projetos-de-software/>.
 * Gerenciando ricos atraves de matrizes. Disponível em<https://danielettinger.com/2011/06/14/gerenciando-os-riscos-do-projeto-com-a-matriz-de-probabilidade-e-impacto/>
