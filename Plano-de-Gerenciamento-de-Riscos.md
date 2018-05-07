@@ -1,10 +1,10 @@
 # 1 - Introdução 
 
-Esse documento tem como objetivo identificar riscos futuros que podem atrasar ou dificultar o desenvolvimento da aplicação,sendo internos ou externos e traçar planos de contingências para minimizar ou até mesmo evitar que eles ocorram.É de suma importância para o desenvolvimento do projeto,,visando que ainda possam existir riscos não mapeados.
+Esse documento tem como objetivo identificar riscos futuros que podem atrasar ou dificultar o desenvolvimento da aplicação,sendo internos ou externos e traçar planos de contingências para minimizar ou até mesmo evitar que eles ocorram.É de suma importância para o desenvolvimento do projeto,visando que ainda possam existir riscos não mapeados.
 
 # 2 - Estrutura analítica de riscos
 
-[EstruturaAnalitica]!()
+![EstruturaAnalitica](https://imgur.com/7vKSz5K)
 
 ## 2.1 - Descrição do EAR
 
