@@ -10,12 +10,20 @@ Dos quais decompomos até identificarmos operacionalizações que nos viabilizas
 
 #### Versão 1
 
-![NFR-v1](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/NFR-v1.jpg) 
+![NFR-v1](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/NFR-v1.jpg) 
 
 <p align="middle">Figura 1: NFR do projeto PlanUp</p>
 
-[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/NFR-v1.jpg)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/NFR-v1.jpg)
 
+
+#### Versão 2
+
+![NFR-v1](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/NFR-v2.jpg) 
+
+<p align="middle">Figura 2: NFR do projeto PlanUp v2</p>
+
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/NFR-v2.jpg)
 
 
 ## Notas importantes
