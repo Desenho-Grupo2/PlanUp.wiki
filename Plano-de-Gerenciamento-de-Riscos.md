@@ -134,6 +134,6 @@ Diante dos riscos a que qualquer projeto encontra-se exposto, torna-se necessár
 
 # 6 - Referências Bibliográficas
 
-**https://www.elirodrigues.com/2013/09/21/gerenciamento-de-riscos-ear-para-projetos-de-software/**
-**https://danielettinger.com/2011/06/14/gerenciando-os-riscos-do-projeto-com-a-matriz-de-probabilidade-e-impacto/**
-**https://teoriadapratica.org/2014/01/01/probabilidade-e-impacto-de-riscos/**
+* Gerenciamento de riscos para projetos de software. Disponível em<https://www.elirodrigues.com/2013/09/21/gerenciamento-de-riscos-ear-para-projetos-de-software/>.
+* Gerenciando ricos atraves de matrizes. Disponível em<https://danielettinger.com/2011/06/14/gerenciando-os-riscos-do-projeto-com-a-matriz-de-probabilidade-e-impacto/>
+* Probabilidade e impacto de riscos. Disponível em <https://teoriadapratica.org/2014/01/01/probabilidade-e-impacto-de-riscos/>
