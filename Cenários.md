@@ -117,13 +117,13 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Calcular Produtividade</p> 
-<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir colocar suas notas de atividades no sistema.</p> 
-<b>Contexto:</b> A fim de conseguir saber como está suas condições nas disciplinas, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) coloca suas notas no sistema.</p> 
+<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir colocar suas [notas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-05) de atividades no sistema.</p> 
+<b>Contexto:</b> A fim de conseguir saber como está suas condições nas disciplinas, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) coloca suas [notas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-05) no sistema.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere suas notas no sistema.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere suas [notas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-05) no sistema.</li>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) escolhe o tipo de cálculo que é utilizado na disciplina.</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere as notas no sistema.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere as [notas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-05) no sistema.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter disciplinas cadastradas no sistema.</p>
 
