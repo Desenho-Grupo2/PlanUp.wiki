@@ -96,7 +96,44 @@ Diante dos riscos a que qualquer projeto encontra-se exposto, torna-se necessár
 
 # 5 - Riscos identificados
 
+## 5.1 - Riscos técnicos
+
 |Risco|Impacto|Probabilidade|Prevenção|Resposta|Prioridade|
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----|
 |Dificuldade com as tecnologias utilizadas|alto|provável|treinamento e pareamento|pareamento e troca de informações entre os membros|15|
 |Dificuldade para manter a  rastreabilidade dos requisitos|alto|pouco provável|definir rastreabilidade dos requisitos|manter os rastros para mantermos a rastreabilidade|5|
+
+## 5.2 - Riscos externos
+
+|Risco|Impacto|Probabilidade|Prevenção|Resposta|Prioridade|
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----|
+|Ausencia de cliente|moderado|provável|definir um escopo de acordo com o que a disciplina exige|redefinir escopo|9|
+|Professores da UnB entrarem em greve|alto|esperado|-|-|25|
+
+## 5.3 - Riscos de qualidade
+
+|Risco|Impacto|Probabilidade|Prevenção|Resposta|Prioridade|
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----|
+|Ausencia de testes|alto|muito provável|utilizar testes na aplicação|capacitação da equipe e execução de testes|20|
+|Sistema falhar|baixo|pouco provável|testas as funcionalidades|deixa o código o mais conciso e coeso para que não ocorram erros|4|
+
+## 5.4 - Riscos de Organização
+
+|Risco|Impacto|Probabilidade|Prevenção|Resposta|Prioridade|
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----|
+|Falta de comprometimento ou desistência da disciplina por algum integrante da equipe|alto|pouco provável|tentar motivas os membros da equipe|ajudar os membros da equipe a melhorar o desempenho|10|
+|Falta de comunicação entre os membros da equipe|alto|provável|fazer com que todos os membros consigam ter uma comunicação direta |melhorar a comunicação entre a equipe usando meios de comunicação online|15|
+
+## 5.5 - Riscos de Gerencia do projeto
+
+|Risco|Impacto|Probabilidade|Prevenção|Resposta|Prioridade|
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----|
+|Escopo mal definido|alto|moderado|Identificar requisitos utilizando técnicas de elicitação|redefinir escopo|15|
+|Atrasao na entrega de tarefas|alto|esperado|Utilização de um cronograma com atribuição de tempo suficiente|Reavaliar cronograma e demonstrar a importância do cumprimento dos prazos|25|
+|Equipe ser auto gerenciável|alto|moderado|Definir um PO e ScrumMaster|Gerenciamento e cobrança para a entrega das histórias por parte do PO e scrum master|15|
+
+# 6 - Referências Bibliográficas
+
+**https://www.elirodrigues.com/2013/09/21/gerenciamento-de-riscos-ear-para-projetos-de-software/**
+**https://danielettinger.com/2011/06/14/gerenciando-os-riscos-do-projeto-com-a-matriz-de-probabilidade-e-impacto/**
+**https://teoriadapratica.org/2014/01/01/probabilidade-e-impacto-de-riscos/**
