@@ -23,7 +23,7 @@
 
 ## 1 - Introdução
 
-O objetivo deste plano é orientar contribuidores sobre como contribuir com o projeto, considerando todas as convenções e padrões internos a equipe bem como as ferramentas utilizadas no processo.
+O objetivo deste plano é orientar contribuidores sobre como contribuir com o projeto, considerando todas as convenções e padrões internos a equipe bem como as ferramentas utilizadas no processo de desenvolvimento.
 
 ## 2 - Itens de configuração
 
@@ -33,9 +33,9 @@ Serão tratados como itens de configuração para este projeto o **código** e a
 
 ## 3 - Ferramentas
 
-|Ferramenta | Descrição de Uso|
+| Ferramenta | Descrição de Uso|
 |:----:|:---------:|
-|Git| Ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código|
+| Git| Ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código|
 |Github| Responsável pela hospedagem do código fonte, documentações, manuntenção de artefatos de requisitos e todos os outros artefatos do projeto |
 |Docker| Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade |
 |Travis CI| Ferramenta para auxiliar na integração contínua no repositório do GitHub |
@@ -47,7 +47,7 @@ Serão tratados como itens de configuração para este projeto o **código** e a
 
 ### 4.1 - Política de Commits
 
-As mensagens de commit devem ser escritas de forma objetiva, curta e utilizando o idioma inglês. A mensagem deve explicar brevemente o conteúdo do commit.
+As mensagens dos commits devem ser escritas de forma curta e objetiva, no idioma inglês. A mensagem deve explicar brevemente o conteúdo do commit.
 
 ### 4.2 - Política de Branches
 
@@ -71,7 +71,7 @@ O nome de todas as branches devem ser escritas em letras `minúsculas` e em `sna
 #### 4.3.2 Padrões para Histórias de Usuário
 
 
-**Nome da branch:** `feature_` + `nome_do_caso_da_historia`
+**Nome da branch:** `feature_` + `nome_da_historia`
 
 **Exemplo:** `feature_delete_user`
 
