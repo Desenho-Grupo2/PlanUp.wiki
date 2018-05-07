@@ -62,7 +62,7 @@
 										<li>O administrador deve realizar as atividades que lhe permita cadastrar as disciplinas no sistema.</li>
 										<li>Após as disciplinas serem devidamente organizada, deve ser coletadas as informações sobre estas.</li>
 										<li>Após as disciplinas serem cadastradas no sistema, agora deverá ser feito uma atividade que lhe permita excluir alguma atividade do sistema.</li>
-										<li>Com os passos anteriores feitos, só falta disponibilizar as disciplinas para que os [alunos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) possam adicionar ou excluir-las de sua lista de disciplinas.</li>
+										<li>Com os passos anteriores feitos, só [falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) disponibilizar as disciplinas para que os [alunos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) possam adicionar ou excluir-las de sua lista de disciplinas.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O sistema estar funcionando. </p>
 
@@ -102,12 +102,12 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Adicionar Faltas / Presença</p> 
-<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir adicionar faltas ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) nas disciplinas que está cursando.</p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) agora com as matérias adicionadas em seu perfil, deseja colocar faltas ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) nas disciplinas para verificar se o mesmo está em condição de reprovar por falta ou está tranquilo em relação a [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03).</p> 
+<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir adicionar [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) nas disciplinas que está cursando.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) agora com as matérias adicionadas em seu perfil, deseja colocar [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) nas disciplinas para verificar se o mesmo está em condição de reprovar por [falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ou está tranquilo em relação a [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03).</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) adiciona uma falta ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) na disciplina.</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) pode adicionar uma falta a uma disciplina e ver quantas faltas ainda pode ter.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) adiciona uma [falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) na disciplina.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) pode adicionar uma [falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) a uma disciplina e ver quantas [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ainda pode ter.</li>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) pode adicionar uma [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) na disciplina.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> </p>
@@ -191,12 +191,12 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Notificar Presença</p> 
-<b>Objetivo:</b> Visualizar as [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) e faltas em uma disciplina.</p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) com o intuito de verificar sua situação de [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/faltas em uma disciplina, deseja receber notificações sobre sobre a quantidade de faltas que ele pode ter em uma disciplina.</p> 
+<b>Objetivo:</b> Visualizar as [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) e [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) em uma disciplina.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) com o intuito de verificar sua situação de [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) em uma disciplina, deseja receber notificações sobre sobre a quantidade de [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) que ele pode ter em uma disciplina.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/),Sistema</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já adicionou uma [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/falta na disciplina</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja receber notificações sobre suas [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/faltas</li>
-										<li>O sistema manda notificações sobre as [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/faltas em uma disciplina</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já adicionou uma [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) na disciplina</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja receber notificações sobre suas [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08)</li>
+										<li>O sistema manda notificações sobre as [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) em uma disciplina</li>
 									</ul> </p>
-<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter adicionado [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/faltas na disciplina</p>
+<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter adicionado [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) na disciplina</p>
