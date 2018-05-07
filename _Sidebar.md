@@ -1,6 +1,6 @@
 ### PlanUP :chart_with_upwards_trend: 
 
-* [Home](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki)
+* [Home](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki) :house_with_garden: 
 
 ***
 
