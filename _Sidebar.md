@@ -19,6 +19,7 @@
  * [Features](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Features)
  - [NFR](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR) :cloud:
    - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/NFR#vers%C3%A3o-1)
+   - [versão 2](https://github.com/Desenho-Grupo2/PlanUp/wiki/NFR#vers%C3%A3o-2)
  * [Roadmap](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Roadmap) 
  - [iStar](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar) :star: 
    - [versão 1](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/iStar#vers%C3%A3o-1)
