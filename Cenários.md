@@ -196,7 +196,7 @@
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/),Sistema</p> 
 <b>Episódios:</b> <ul>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já adicionou uma [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/falta na disciplina</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja receber notificações sobre suas presenças/faltas</li>
-										<li>O sistema manda notificações sobre as presenças/faltas em uma disciplina</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja receber notificações sobre suas [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/faltas</li>
+										<li>O sistema manda notificações sobre as [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/faltas em uma disciplina</li>
 									</ul> </p>
-<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter adicionado presenças/faltas na disciplina</p>
+<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter adicionado [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/faltas na disciplina</p>
