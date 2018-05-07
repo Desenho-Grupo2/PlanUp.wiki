@@ -4,7 +4,7 @@ Esse documento tem como objetivo identificar riscos futuros que podem atrasar ou
 
 # 2 - Estrutura analítica de riscos
 
-![EstruturaAnalitica](https://imgur.com/7vKSz5K)
+![EstruturaAnalitica](https://i.imgur.com/7vKSz5K.png)
 
 ## 2.1 - Descrição do EAR
 
