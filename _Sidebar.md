@@ -36,6 +36,7 @@
 
  * [Plano de Gerenciamento de Configuração
 ](https://github.com/Desenho-Grupo2/PlanUp/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
+ * [Plano de Gerenciamento de Riscos](https://github.com/Desenho-Grupo2/PlanUp/wiki/Plano-de-Gerenciamento-de-Riscos)
 
 ## Planejamento de Sprints :repeat_one:   
  - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release) 
