@@ -20,7 +20,7 @@ Sendo o Aluno um ator e o Sistema um agente.
 
 ![iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/planUp-istar.jpg)
 
-Figura 1: iStar PlanUp v1.0
+<p align="middle">Figura 1: iStar PlanUp v1.0</p>
 
 [imagem ampliada](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/planUp-istar.jpg)
 
@@ -29,7 +29,7 @@ Figura 1: iStar PlanUp v1.0
 
 ![iStar](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/istar-v2.jpg)
 
-Figura 2: iStar PlanUp v2.0
+<p align="middle">Figura 2: iStar PlanUp v2.0</p>
 
 [imagem ampliada](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/PlanUp/imgs/istar-v2.jpg)
 
