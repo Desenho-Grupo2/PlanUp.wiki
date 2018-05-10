@@ -12,7 +12,6 @@
 * [Protótipo de baixa fidelidade](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Elicita%C3%A7%C3%A3o-de-requisitos#5-prot%C3%B3tipo-de-baixa-fidelidade)
 
 ### Modelagem de Requisitos :memo:   
- * [Modelagem do Processo](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelagem-do-Processo)
  * [Cenários](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Cen%C3%A1rios)
  * [Léxicos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxicos)
  * [Épicos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/%C3%89picos)
@@ -37,6 +36,7 @@
 ](https://github.com/Desenho-Grupo2/PlanUp/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
  * [Plano de Gerenciamento de Riscos](https://github.com/Desenho-Grupo2/PlanUp/wiki/Plano-de-Gerenciamento-de-Riscos)
  * [Roadmap](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Roadmap) 
+ * [Modelagem do Processo](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Modelagem-do-Processo)
 
 ## Planejamento de Sprints :repeat_one:   
  - [Planejamento da Release](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Planejamento-da-Release) 
