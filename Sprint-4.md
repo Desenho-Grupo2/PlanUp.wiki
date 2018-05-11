@@ -10,8 +10,6 @@
 
 ### Reunião / Sprint Planning
 
-[<b>Ata de reunião</b>](https://docs.google.com/document/d/1w2UHzbO_mZYDteW9lVBS7A3e_hgHOS8_o_2nEo7eVqM/edit?usp=sharing)
-
 <b>Quadro de presença</b>
 
 |Nome|Presente|
@@ -48,7 +46,7 @@
 
 ### Burndown
 
-![Burndown Sprint 3](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/burndown4.png) 
+![Burndown Sprint 4](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/burndown4.png) 
 
 <p align="middle">Figura 2: Burndown da Sprint 4</p>
 

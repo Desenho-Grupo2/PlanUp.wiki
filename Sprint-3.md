@@ -10,8 +10,6 @@
 
 ### Reunião / Sprint Planning
 
-[<b>Ata de reunião</b>]()
-
 <b>Quadro de presença</b>
 
 |Nome|Presente|
