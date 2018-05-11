@@ -28,7 +28,7 @@
 
 <b>Local:</b> FGA <br>
 
-<b>Horário:</b> 013:30 ás 17:30
+<b>Horário:</b> 13:30 ás 17:30
 
 <p align="justify"><b>Descrição:</b> A reunião ocorreu de forma presencial com a participação de 6 dos 7 membros, com o objetivo principal de alinhar a visão sobre o projeto entre todos os membros da equipe, além de ajustar o escopo completo do projeto. Foi planejado a entrega de histórias que ficaram em débito da Sprint 3, além de alguns diagramas e documentos que deveriam ser criados ou, caso ja existissem, aprimorados.  </p>
 
