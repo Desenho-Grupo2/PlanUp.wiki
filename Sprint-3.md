@@ -40,3 +40,19 @@
 	<li> US06 </li>
 	<li> US12 </li>
 </ul>
+
+### Planejamento Sprint 3
+
+![Planejamento Sprint 3](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planejamento3.png) 
+
+<p align="middle">Figura 1: Planejamento da Sprint 3</p>
+
+### Burndown
+
+![Burndown Sprint 3](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/burndown3.png) 
+
+<p align="middle">Figura 2: Burndown da Sprint 3</p>
+
+### Resultados
+
+<p align="justify"> Nessa sprint ao observar o burndown da Sprint 3, percebe-se que não foram entregues muitos pontos. Apenas a US02 foi entregue nessa Sprint. </p>
