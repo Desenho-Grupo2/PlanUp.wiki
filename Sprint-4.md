@@ -39,3 +39,19 @@
 	<li> US06 </li>
 	<li> US12 </li>
 </ul>
+
+### Planejamento Sprint 4
+
+![Planejamento Sprint 4](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/planejamento4.png) 
+
+<p align="middle">Figura 1: Planejamento da Sprint 4</p>
+
+### Burndown
+
+![Burndown Sprint 3](https://raw.githubusercontent.com/wiki/Desenho-Grupo2/welcometotheDjango/imgs/burndown4.png) 
+
+<p align="middle">Figura 2: Burndown da Sprint 4</p>
+
+### Resultados
+
+<p align="justify"> Nessa sprint, mesmo as histórias sendo débitos da Sprint 3, só foi entregue a US12. As outras duas histórias ficaram como débitos para a próxima Sprint.</p>
