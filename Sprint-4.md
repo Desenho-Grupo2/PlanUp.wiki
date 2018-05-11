@@ -6,7 +6,7 @@
 
 ### Período
 
-<b>Duração: </b> 15/04 a 21/04 <br>
+<b>Duração: </b> 14/04 a 21/04 <br>
 
 ### Reunião / Sprint Planning
 
