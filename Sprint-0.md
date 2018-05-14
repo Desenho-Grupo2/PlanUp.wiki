@@ -8,8 +8,6 @@
 
 ### Reunião
 
-[<b>Ata de reunião</b>](https://docs.google.com/document/d/1XV_tReV4V2H3HSgzedhEgYKDWVBHsobmLxgooOH5Ya0/edit)
-
 <b>Quadro de presença</b>
 
 |Nome|Presente|

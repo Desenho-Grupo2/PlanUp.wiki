@@ -1,1 +1,1 @@
-Arquitetura e Desenho de Software 1.2018 - Grupo2: WelcometotheDjango - GPL-3.0
+Arquitetura e Desenho de Software 1.2018 - Grupo2: PlanUp - GPL-3.0

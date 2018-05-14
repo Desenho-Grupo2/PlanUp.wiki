@@ -62,7 +62,7 @@
 										<li>O administrador deve realizar as atividades que lhe permita cadastrar as disciplinas no sistema.</li>
 										<li>Após as disciplinas serem devidamente organizada, deve ser coletadas as informações sobre estas.</li>
 										<li>Após as disciplinas serem cadastradas no sistema, agora deverá ser feito uma atividade que lhe permita excluir alguma atividade do sistema.</li>
-										<li>Com os passos anteriores feitos, só falta disponibilizar as disciplinas para que os [alunos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) possam adicionar ou excluir-las de sua lista de disciplinas.</li>
+										<li>Com os passos anteriores feitos, só [falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) disponibilizar as disciplinas para que os [alunos](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) possam adicionar ou excluir-las de sua lista de disciplinas.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O sistema estar funcionando. </p>
 
@@ -72,7 +72,7 @@
 
 <b>Título:</b> Gerenciar Disciplinas </p> 
 <b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir gerenciar suas disciplinas em seu perfil. </p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) com a intenção de visualizar sua grade horária e assim se programar melhor, deseja adicionar suas disciplinas no sistema.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) com a intenção de visualizar sua [grade](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) horária e assim se [programar](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-02) melhor, deseja adicionar suas disciplinas no sistema.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) agora poderá adicionar ou excluir as disciplinas.</li>
@@ -92,7 +92,7 @@
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) poderá visualizar as disciplinas em seu perfil.</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) agora conseguirá ver suas disciplinas em uma grade horária.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) agora conseguirá ver suas disciplinas em uma [grade](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) horária.</li>
 										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje, ele poderá excluir uma disciplina em seu perfil.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter disciplinas cadastradas no sistema.</p>
@@ -102,13 +102,13 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Adicionar Faltas / Presença</p> 
-<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir adicionar faltas ou presença nas disciplinas que está cursando.</p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) agora com as matérias adicionadas em seu perfil, deseja colocar faltas ou presença nas disciplinas para verificar se o mesmo está em condição de reprovar por falta ou está tranquilo em relação a presença.</p> 
+<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir adicionar [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) nas disciplinas que está cursando.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) agora com as matérias adicionadas em seu perfil, deseja colocar [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) nas disciplinas para verificar se o mesmo está em condição de reprovar por [falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ou está tranquilo em relação a [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03).</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) adiciona uma falta ou presença na disciplina.</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) pode adicionar uma falta a uma disciplina e ver quantas faltas ainda pode ter.</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) pode adicionar uma presença na disciplina.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) adiciona uma [falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ou [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) na disciplina.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) pode adicionar uma [falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) a uma disciplina e ver quantas [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) ainda pode ter.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) pode adicionar uma [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) na disciplina.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> </p>
 
@@ -117,13 +117,13 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Calcular Produtividade</p> 
-<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir colocar suas notas de atividades no sistema.</p> 
-<b>Contexto:</b> A fim de conseguir saber como está suas condições nas disciplinas, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) coloca suas notas no sistema.</p> 
+<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) conseguir colocar suas [notas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-05) de atividades no sistema.</p> 
+<b>Contexto:</b> A fim de conseguir saber como está suas condições nas disciplinas, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) coloca suas [notas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-05) no sistema.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere suas notas no sistema.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere suas [notas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-05) no sistema.</li>
 										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) escolhe o tipo de cálculo que é utilizado na disciplina.</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere as notas no sistema.</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) insere as [notas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-05) no sistema.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter disciplinas cadastradas no sistema.</p>
 
@@ -146,14 +146,14 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Manter Tarefa</p> 
-<b>Objetivo:</b> Auxiliar o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) em suas tarefas diárias escolares.</p> 
-<b>Contexto:</b> Com o intuito de facilitar o seu agendamento de tarefas, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja uma área onde poderá ser criadas tarefas que lhe ajude a lembrar dos trabalhos e provas.</p> 
+<b>Objetivo:</b> Auxiliar o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) em suas [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) diárias escolares.</p> 
+<b>Contexto:</b> Com o intuito de facilitar o seu agendamento de [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07), o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja uma área onde poderá ser criadas [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) que lhe ajude a lembrar dos trabalhos e provas.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
-										<li>Como primeiro passo, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) vai até a opção de criar uma tarefa.</li>
-										<li>Após ter criado uma tarefa com sucesso, vê se a mesma está na página de tarefas com as mesmas informações que colocou anteriormente.</li>
-										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje alterar alguma informação da tarefa, o mesmo basta clicar na tarefa e alterar o que desejar.</li>
-										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje excluir uma tarefa, está opção também será fornecida.</li>
+										<li>Como primeiro passo, o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) vai até a opção de criar uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07).</li>
+										<li>Após ter criado uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) com sucesso, vê se a mesma está na página de [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) com as mesmas informações que colocou anteriormente.</li>
+										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje alterar alguma informação da [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07), o mesmo basta clicar na [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) e alterar o que desejar.</li>
+										<li>Caso o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseje excluir uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07), está opção também será fornecida.</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado</p>
 
@@ -162,12 +162,12 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Visualizar Tarefas</p> 
-<b>Objetivo:</b> Visualizar as tarefas que o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já cadastrou.</p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) após ter criado uma tarefa, deseja visualizar esta tarefa.</p> 
+<b>Objetivo:</b> Visualizar as [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) que o [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já cadastrou.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) após ter criado uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07), deseja visualizar esta [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07).</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/)</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já criou uma tarefa</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja visualizar sua(s) tarefa(s)</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já criou uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja visualizar sua(s) [tarefa(s)](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)(s)</li>
 									</ul> </p>
 <b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado</p>
 
@@ -176,27 +176,27 @@
 <b>***************</b> <br>
 
 <b>Título:</b> Notificar Tarefas</p> 
-<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) ser notificado sobre as tarefas cadastradas.</p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) ser notificado sobre as tarefas que ele cadastrou e que o prazo de expiração está próximo.</p> 
+<b>Objetivo:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) ser notificado sobre as [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) cadastradas.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) ser notificado sobre as [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07) que ele cadastrou e que o prazo de expiração está próximo.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/),Sistema</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já criou uma tarefa</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja visualizar receber notificações sobre suas tarefas</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já criou uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja visualizar receber notificações sobre suas [tarefas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)</li>
 										<li>O sistema manda notificações sobre as atividades cadastradas que estão prestes a serem expiradas</li>
 									</ul> </p>
-<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter cadastrado uma tarefa</p>
+<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter cadastrado uma [tarefa](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-07)</p>
 
 <b>***************</b><br> 
 	<b>Cenário 013</b> <br>
 <b>***************</b> <br>
 
 <b>Título:</b> Notificar Presença</p> 
-<b>Objetivo:</b> Visualizar as presenças e faltas em uma disciplina.</p> 
-<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) com o intuito de verificar sua situação de presença/faltas em uma disciplina, deseja receber notificações sobre sobre a quantidade de faltas que ele pode ter em uma disciplina.</p> 
+<b>Objetivo:</b> Visualizar as [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03) e [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) em uma disciplina.</p> 
+<b>Contexto:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) com o intuito de verificar sua situação de [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) em uma disciplina, deseja receber notificações sobre sobre a quantidade de [faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) que ele pode ter em uma disciplina.</p> 
 <b>Atores:</b> [Aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/),Sistema</p> 
 <b>Episódios:</b> <ul>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já adicionou uma presença/falta na disciplina</li>
-										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja receber notificações sobre suas presenças/faltas</li>
-										<li>O sistema manda notificações sobre as presenças/faltas em uma disciplina</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) já adicionou uma [presença](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[falta](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) na disciplina</li>
+										<li>O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) deseja receber notificações sobre suas [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08)</li>
+										<li>O sistema manda notificações sobre as [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) em uma disciplina</li>
 									</ul> </p>
-<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter adicionado presenças/faltas na disciplina</p>
+<b>Pré-Condições:</b> O [aluno](https://github.com/Desenho-Grupo2/welcometotheDjango/wiki/Léxico-01/) estar logado e ter adicionado [presenças](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-03)/[faltas](https://github.com/Desenho-Grupo2/PlanUp/wiki/L%C3%A9xico-08) na disciplina</p>
